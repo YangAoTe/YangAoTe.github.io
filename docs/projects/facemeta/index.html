@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FaceMeta — Campus-Wide Semester Registration — Enkhtur Yalalt</title>
+    <meta name="description" content="Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027." />
+    <link rel="canonical" href="https://yangaote.github.io/projects/facemeta/" />
+    <link rel="alternate" hreflang="en" href="https://yangaote.github.io/projects/facemeta/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://yangaote.github.io/zh/projects/facemeta/" />
+    <link rel="alternate" hreflang="x-default" href="https://yangaote.github.io/projects/facemeta/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Enkhtur Yalalt" />
+    <meta property="og:title" content="FaceMeta — Campus-Wide Semester Registration — Enkhtur Yalalt" />
+    <meta property="og:description" content="Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027." />
+    <meta property="og:url" content="https://yangaote.github.io/projects/facemeta/" />
+    <meta property="og:image" content="https://yangaote.github.io/og/project-facemeta-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FaceMeta — Campus-Wide Semester Registration — Enkhtur Yalalt" />
+    <meta name="twitter:description" content="Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027." />
+    <meta name="twitter:image" content="https://yangaote.github.io/og/project-facemeta-en.png" />
+
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yangaote.github.io/#person",
+      "name": "Enkhtur Yalalt",
+      "alternateName": [
+        "杨特",
+        "Энхтүр Ялалт"
+      ],
+      "url": "https://yangaote.github.io",
+      "email": "mailto:yalalt.enkhtur@gmail.com",
+      "jobTitle": "Computer Science undergraduate at HITSZ building production face-recognition and LLM systems — working on trustworthy, data-centric AI.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Harbin Institute of Technology, Shenzhen"
+      },
+      "knowsAbout": [
+        "Robust and trustworthy face recognition",
+        "Retrieval-augmented generation and LLM applications",
+        "Applied systems and backend engineering"
+      ],
+      "sameAs": [
+        "https://github.com/YangAoTe",
+        "https://www.linkedin.com/in/yalalt-enkhtur"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "FaceMeta — Campus-Wide Semester Registration",
+      "description": "Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027.",
+      "programmingLanguage": [
+        "Python",
+        "InsightFace",
+        "ONNX Runtime",
+        "Flask",
+        "Docker",
+        "SQLite",
+        "Kotlin",
+        "CameraX",
+        "ML Kit"
+      ],
+      "author": {
+        "@id": "https://yangaote.github.io/#person"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <header class="masthead">
+        <nav class="topnav" aria-label="Primary">
+            <a href="/">Home</a>
+            <a href="/projects/" aria-current="page">Projects</a>            <a href="/zh/projects/facemeta/" hreflang="zh-Hans" lang="zh-Hans">中文</a>          </nav>
+      </header>
+
+      <main id="main">
+<article class="wrap">
+  <header class="case-head">
+    <p class="small"><a href="/projects/">All projects</a></p>
+    <h1>FaceMeta — Campus-Wide Semester Registration</h1>
+    <div class="case-meta">
+      <span>Backend and recognition design · 2026 – present</span>
+      <span>Python, InsightFace, ONNX Runtime, Flask, Docker, SQLite, Kotlin, CameraX, ML Kit</span>
+    </div>
+  </header>
+
+  <figure class="demo">    <div class="demo__frame"><span>GIF demo</span></div>
+    <figcaption>A short screen recording of this project goes here.</figcaption>  </figure>
+
+  <div class="prose">
+    <h2 id="what-i-did">What I did</h2>
+<p>I built the recognition and registration backend for semester re-registration. Detection runs on the Android terminal in Kotlin; recognition, anti-spoofing and roster matching run only on a GPU server in Docker, so the terminal never stores a face template. A match needs cosine distance ≤ 0.60 and a 0.10 margin over the second-best student, registration is idempotent, and every decision goes to an append-only audit log. It went live for international students in Fall 2026 and covers every student from Spring 2027.</p>
+<h2 id="what-i-learned">What I learned</h2>
+<p>A nearest-neighbour match without a margin is a coin flip between two similar faces — the threshold alone does not fix that, the margin does. I also learned that idempotency is a data-model problem: deduplicating at the HTTP layer fails the moment a request times out after the database write, so the natural key on (student, semester) belongs in the schema.</p>
+  </div>
+
+  <p class="small">Code available on request  </p>
+</article>
+      </main>
+
+      <footer class="foot">
+        <span>© Enkhtur Yalalt · 杨特</span>
+        <span><a href="mailto:yalalt.enkhtur@gmail.com">yalalt.enkhtur@gmail.com</a></span>
+        <span>Built as a static site. No trackers, no cookies, no third-party requests.</span>
+      </footer>
+    </div>
+  </body>
+</html>

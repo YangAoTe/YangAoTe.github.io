@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block main %}
+<article class="wrap">
+  <header class="case-head">
+    <p class="small"><a href="{{ routes.projects[lang] }}">{{ ui.backToProjects }}</a></p>
+    <h1>{{ tr(project.name, lang) }}</h1>
+    <div class="case-meta">
+      <span>{{ tr(project.role, lang) }} · {{ tr(project.period, lang) }}</span>
+      <span>{{ project.stack | join(', ') }}</span>
+    </div>
+  </header>
+
+  <figure class="demo">
+    {%- if demo %}
+    <img src="{{ demo }}" alt="{{ ui.demoAlt }} {{ tr(project.name, lang) }}" loading="lazy" />
+    {%- else %}
+    <div class="demo__frame"><span>{{ ui.demoLabel }}</span></div>
+    <figcaption>{{ ui.demoHint }}</figcaption>
+    {%- endif %}
+  </figure>
+
+  <div class="prose">
+    {{ body | safe }}
+  </div>
+
+  <p class="small">
+    {%- for l in project.links %}
+    {%- if l.onRequest %}{{ tr(l.label, lang) }}{% else %}<a href="{{ l.href }}" rel="noopener">{{ tr(l.label, lang) }}</a>{% endif %}
+    {%- endfor %}
+  </p>
+</article>
+{% endblock %}

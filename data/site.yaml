@@ -1,0 +1,192 @@
+# =============================================================================
+# site.yaml — site-wide configuration and every UI string, in both languages.
+# Content facts live in profile.yaml; only chrome and labels live here.
+# =============================================================================
+
+site:
+  url: https://yangaote.github.io
+  repo: https://github.com/YangAoTe/YangAoTe.github.io
+  name: Enkhtur Yalalt
+  defaultLocale: en
+  locales: [en, zh]
+
+seo:
+  titleSuffix: Enkhtur Yalalt
+  # 50–60 characters each, per page and per language (checked by check_site.py)
+  pages:
+    home:
+      en:
+        title: Enkhtur Yalalt — Computer Science, HITSZ
+        description: CS undergraduate at HITSZ building production face-recognition and LLM systems. Ranked 2/137. Two campus systems in daily use.
+      zh:
+        title: Enkhtur Yalalt（杨特）— 哈工大（深圳）计算机
+        description: 哈工大（深圳）计算机科学与技术本科生，开发并部署了在用的校园人脸识别与学期注册系统，专业排名 2/137。
+    projects:
+      en:
+        title: Projects — Enkhtur Yalalt
+        description: Face recognition, campus registration and retrieval-augmented LLM systems, with measured results and engineering detail.
+      zh:
+        title: 项目 — Enkhtur Yalalt（杨特）
+        description: 人脸识别、校园学期注册与检索增强大模型系统，附实测数据与工程细节。
+
+nav:
+  en:
+    home: Home
+    projects: Projects
+  zh:
+    home: 首页
+    projects: 项目
+
+ui:
+  en:
+    skip: Skip to content
+    nav_aria: Primary
+    actions: Actions
+    summary: Summary
+    orcid: ORCID
+    langSwitch: Language
+    switchToZh: 中文
+    switchToEn: English
+    themeToggle: Toggle colour theme
+    themeLight: Switch to light theme
+    themeDark: Switch to dark theme
+    emailShort: Email
+    details: Details
+    shortBio: Short Bio
+    researchInterests: Research Interests
+    honorsAndAwards: Honors and Awards
+    demoLabel: GIF demo
+    demoHint: A short screen recording of this project goes here.
+    demoAlt: Screen recording of
+    email: Email
+    github: GitHub
+    highlights: Highlights
+    selectedProjects: Selected Projects
+    allProjects: All projects
+    readCaseStudy: Read case study
+    backToProjects: All projects
+    education: Education
+    experience: Experience
+    leadership: Leadership
+    honours: Honours and awards
+    interests: Research interests
+    contact: Contact
+    skills: Skills
+    languages: Languages
+    volunteering: Volunteering
+    projectsTitle: Projects
+    onThisPage: On this page
+    footerNote: Built as a static site. No trackers, no cookies, no third-party requests.
+    lastUpdated: Last updated
+    notFoundTitle: Page not found
+    notFoundBody: That page does not exist. It may have moved, or the link may be mistyped.
+    notFoundTitleZh: 页面不存在
+    notFoundBodyZh: 该页面不存在，可能已移动，或链接输入有误。
+    notFoundHome: Go to the home page
+    coursework: Coursework
+    metricContext: Context
+    sourceLabel: Source
+    metricLabel: Metric
+    codeOnRequest: Code available on request
+    repository: Repository
+    metricSource:
+      benchmark: Benchmark
+      evaluation: Evaluation
+      repository: Repository
+      design: Design
+      deployment: Deployment
+      competition: Competition
+      implementation: Implementation
+    role: Role
+    period: Period
+    stack: Stack
+    links: Links
+    results: Results
+    figureMissing: Figure to be added
+    toc: Contents
+    present: Present
+  zh:
+    skip: 跳到主要内容
+    nav_aria: 主导航
+    actions: 操作
+    summary: 个人简介
+    orcid: ORCID
+    langSwitch: 语言
+    switchToZh: 中文
+    switchToEn: English
+    themeToggle: 切换配色主题
+    themeLight: 切换到浅色主题
+    themeDark: 切换到深色主题
+    emailShort: 电子邮件
+    details: 详情
+    shortBio: 简介
+    researchInterests: 研究方向
+    honorsAndAwards: 荣誉与奖项
+    demoLabel: 演示动图
+    demoHint: 此处放置该项目的演示录屏。
+    demoAlt: 演示录屏：
+    email: 电子邮件
+    github: GitHub
+    highlights: 亮点
+    selectedProjects: 代表项目
+    allProjects: 全部项目
+    readCaseStudy: 阅读项目详情
+    backToProjects: 全部项目
+    education: 教育背景
+    experience: 工作经历
+    leadership: 领导与组织
+    honours: 荣誉与奖项
+    interests: 研究方向
+    contact: 联系方式
+    skills: 专业技能
+    languages: 语言能力
+    volunteering: 志愿服务
+    projectsTitle: 项目
+    onThisPage: 本页目录
+    footerNote: 本站为纯静态页面：无统计脚本、无 Cookie、无第三方资源。
+    lastUpdated: 最后更新
+    notFoundTitle: 页面不存在
+    notFoundBody: 该页面不存在，可能已移动，或链接输入有误。
+    notFoundTitleZh: 页面不存在
+    notFoundBodyZh: 该页面不存在，可能已移动，或链接输入有误。
+    notFoundHome: 返回首页
+    coursework: 主修课程
+    metricContext: 语境
+    sourceLabel: 来源
+    metricLabel: 指标
+    codeOnRequest: 代码可应要求提供
+    repository: 代码仓库
+    metricSource:
+      benchmark: 基准测试
+      evaluation: 评测
+      repository: 代码仓库
+      design: 设计约束
+      deployment: 部署记录
+      competition: 竞赛
+      implementation: 实现
+    role: 角色
+    period: 时间
+    stack: 技术栈
+    links: 链接
+    results: 结果
+    figureMissing: 待补充图片
+    toc: 目录
+    present: 至今
+
+# Routes: each page exists at both the English path and the /zh/ path.
+routes:
+  home: { en: /, zh: /zh/ }
+  projects: { en: /projects/, zh: /zh/projects/ }
+
+# External origins that may appear as plain <a href> links.
+allowed_link_origins:
+  - https://github.com
+  - https://www.linkedin.com
+  - https://linkedin.com
+  - https://scholar.google.com
+  - https://orcid.org
+  - https://www.bilibili.com
+  - https://bilibili.com
+  - https://www.youtube.com
+  - https://youtube.com
+  - mailto:

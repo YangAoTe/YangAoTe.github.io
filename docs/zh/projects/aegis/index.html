@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aegis — 金融智能体系统 — Enkhtur Yalalt</title>
+    <meta name="description" content="与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。" />
+    <link rel="canonical" href="https://yangaote.github.io/zh/projects/aegis/" />
+    <link rel="alternate" hreflang="en" href="https://yangaote.github.io/projects/aegis/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://yangaote.github.io/zh/projects/aegis/" />
+    <link rel="alternate" hreflang="x-default" href="https://yangaote.github.io/projects/aegis/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Enkhtur Yalalt" />
+    <meta property="og:title" content="Aegis — 金融智能体系统 — Enkhtur Yalalt" />
+    <meta property="og:description" content="与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。" />
+    <meta property="og:url" content="https://yangaote.github.io/zh/projects/aegis/" />
+    <meta property="og:image" content="https://yangaote.github.io/og/project-aegis-zh.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Aegis — 金融智能体系统 — Enkhtur Yalalt" />
+    <meta name="twitter:description" content="与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。" />
+    <meta name="twitter:image" content="https://yangaote.github.io/og/project-aegis-zh.png" />
+
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yangaote.github.io/#person",
+      "name": "Enkhtur Yalalt",
+      "alternateName": [
+        "杨特",
+        "Энхтүр Ялалт"
+      ],
+      "url": "https://yangaote.github.io",
+      "email": "mailto:yalalt.enkhtur@gmail.com",
+      "jobTitle": "哈工大（深圳）计算机科学与技术专业本科生，在校内部署了人脸识别与学期注册系统，关注可信、以数据为中心的人工智能。",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "哈尔滨工业大学（深圳）"
+      },
+      "knowsAbout": [
+        "鲁棒与可信的人脸识别",
+        "检索增强生成与大模型应用",
+        "应用系统与后端工程"
+      ],
+      "sameAs": [
+        "https://github.com/YangAoTe",
+        "https://www.linkedin.com/in/yalalt-enkhtur"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "Aegis — 金融智能体系统",
+      "description": "与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。",
+      "programmingLanguage": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "LangGraph",
+        "Pydantic",
+        "Docker",
+        "pytest"
+      ],
+      "author": {
+        "@id": "https://yangaote.github.io/#person"
+      },
+      "inLanguage": "zh-Hans"
+    }
+  ]
+}
+    </script>  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <div class="page">
+      <header class="masthead">
+        <nav class="topnav" aria-label="主导航">
+            <a href="/zh/">首页</a>
+            <a href="/zh/projects/" aria-current="page">项目</a>            <a href="/projects/aegis/" hreflang="en" lang="en">English</a>          </nav>
+      </header>
+
+      <main id="main">
+<article class="wrap">
+  <header class="case-head">
+    <p class="small"><a href="/zh/projects/">全部项目</a></p>
+    <h1>Aegis — 金融智能体系统</h1>
+    <div class="case-meta">
+      <span>后端与架构 · 2026</span>
+      <span>Python, FastAPI, PostgreSQL, LangGraph, Pydantic, Docker, pytest</span>
+    </div>
+  </header>
+
+  <figure class="demo">    <div class="demo__frame"><span>演示动图</span></div>
+    <figcaption>此处放置该项目的演示录屏。</figcaption>  </figure>
+
+  <div class="prose">
+    <h2 id="_1">我做了什么</h2>
+<p>我设计并实现了 Aegis 的后端。模型可以提出建议，但不能凭自身权限移动资金。智能体编排是与银行核心分离的独立服务；浏览器不持有任何服务令牌，智能体只能通过注册过的工具访问核心。每项特权操作都需要一个短期、单次、绑定请求载荷的授权；金额由服务端以 <code>Decimal</code> 计算，写入经由幂等账本。三级风险策略，142 个 pytest 用例。</p>
+<h2 id="_2">我学到了什么</h2>
+<p>智能体才是不可信组件，因此校验应放在核心的边界，而不是智能体进程的边缘。我也学会了先写对账路径、再写正常路径：一旦核心已落账而响应丢失，无法查询状态的智能体就没有安全的下一步。</p>
+  </div>
+
+  <p class="small"><a href="https://github.com/YangAoTe/FinSAO-Financial_Secure_Agent_Operation_System" rel="noopener">代码仓库</a>  </p>
+</article>
+      </main>
+
+      <footer class="foot">
+        <span>© Enkhtur Yalalt · 杨特</span>
+        <span><a href="mailto:yalalt.enkhtur@gmail.com">yalalt.enkhtur@gmail.com</a></span>
+        <span>本站为纯静态页面：无统计脚本、无 Cookie、无第三方资源。</span>
+      </footer>
+    </div>
+  </body>
+</html>

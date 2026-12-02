@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NOMIN — AI Research Assistant — Enkhtur Yalalt</title>
+    <meta name="description" content="A NotebookLM-style assistant that answers from course materials with slide-by-slide navigation and retrieval." />
+    <link rel="canonical" href="https://yangaote.github.io/projects/nomin/" />
+    <link rel="alternate" hreflang="en" href="https://yangaote.github.io/projects/nomin/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://yangaote.github.io/zh/projects/nomin/" />
+    <link rel="alternate" hreflang="x-default" href="https://yangaote.github.io/projects/nomin/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Enkhtur Yalalt" />
+    <meta property="og:title" content="NOMIN — AI Research Assistant — Enkhtur Yalalt" />
+    <meta property="og:description" content="A NotebookLM-style assistant that answers from course materials with slide-by-slide navigation and retrieval." />
+    <meta property="og:url" content="https://yangaote.github.io/projects/nomin/" />
+    <meta property="og:image" content="https://yangaote.github.io/og/project-nomin-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NOMIN — AI Research Assistant — Enkhtur Yalalt" />
+    <meta name="twitter:description" content="A NotebookLM-style assistant that answers from course materials with slide-by-slide navigation and retrieval." />
+    <meta name="twitter:image" content="https://yangaote.github.io/og/project-nomin-en.png" />
+
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yangaote.github.io/#person",
+      "name": "Enkhtur Yalalt",
+      "alternateName": [
+        "杨特",
+        "Энхтүр Ялалт"
+      ],
+      "url": "https://yangaote.github.io",
+      "email": "mailto:yalalt.enkhtur@gmail.com",
+      "jobTitle": "Computer Science undergraduate at HITSZ building production face-recognition and LLM systems — working on trustworthy, data-centric AI.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Harbin Institute of Technology, Shenzhen"
+      },
+      "knowsAbout": [
+        "Robust and trustworthy face recognition",
+        "Retrieval-augmented generation and LLM applications",
+        "Applied systems and backend engineering"
+      ],
+      "sameAs": [
+        "https://github.com/YangAoTe",
+        "https://www.linkedin.com/in/yalalt-enkhtur"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "NOMIN — AI Research Assistant",
+      "description": "A NotebookLM-style assistant that answers from course materials with slide-by-slide navigation and retrieval.",
+      "programmingLanguage": [
+        "Python",
+        "LLM API",
+        "RAG",
+        "Vector Search"
+      ],
+      "author": {
+        "@id": "https://yangaote.github.io/#person"
+      },
+      "inLanguage": "en"
+    }
+  ]
+}
+    </script>  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="page">
+      <header class="masthead">
+        <nav class="topnav" aria-label="Primary">
+            <a href="/">Home</a>
+            <a href="/projects/" aria-current="page">Projects</a>            <a href="/zh/projects/nomin/" hreflang="zh-Hans" lang="zh-Hans">中文</a>          </nav>
+      </header>
+
+      <main id="main">
+<article class="wrap">
+  <header class="case-head">
+    <p class="small"><a href="/projects/">All projects</a></p>
+    <h1>NOMIN — AI Research Assistant</h1>
+    <div class="case-meta">
+      <span>Backend and retrieval pipeline · Jan 2026 – present</span>
+      <span>Python, LLM API, RAG, Vector Search</span>
+    </div>
+  </header>
+
+  <figure class="demo">    <div class="demo__frame"><span>GIF demo</span></div>
+    <figcaption>A short screen recording of this project goes here.</figcaption>  </figure>
+
+  <div class="prose">
+    <h2 id="what-i-did">What I did</h2>
+<p>I built the backend and retrieval pipeline for NOMIN, a NotebookLM-style assistant for coursework. Course files are parsed, chunked and embedded into a vector index; answers are drawn from passages retrieved across several files at once, so each one can be traced to a slide or a page. Progress and rewards are computed on the server, never by the client. It reached the finals of HIT's first AI Innovation Competition.</p>
+<h2 id="what-i-learned">What I learned</h2>
+<p>Retrieval quality set the ceiling. Early answers were fluent and wrong, and no prompt fixed that — better chunk boundaries and a similarity floor that lets the system refuse did. Moving reward computation to the server also showed how quickly a client-trusted leaderboard ends up measuring JavaScript rather than learning.</p>
+  </div>
+
+  <p class="small">Code available on request  </p>
+</article>
+      </main>
+
+      <footer class="foot">
+        <span>© Enkhtur Yalalt · 杨特</span>
+        <span><a href="mailto:yalalt.enkhtur@gmail.com">yalalt.enkhtur@gmail.com</a></span>
+        <span>Built as a static site. No trackers, no cookies, no third-party requests.</span>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+# Local-only files. The published site lives in docs/ and IS committed.
+
+# Screenshots and scratch files used while reviewing the build
+.shots/
+*.png.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Review harnesses (never publish these)
+docs/light-*.html
+docs/__*.html
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Private source material — never commit
+_inputs/

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block main %}
+<div class="wrap">
+  <section class="case-head">
+    <h1>{{ ui.notFoundTitle }} / {{ ui.notFoundTitleZh }}</h1>
+    <p class="lede">{{ ui.notFoundBody }}</p>
+    <p class="muted" lang="zh-Hans">{{ ui.notFoundBodyZh }}</p>
+    <p><a href="{{ routes.home.en }}">{{ ui.notFoundHome }}</a></p>
+  </section>
+</div>
+{% endblock %}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FaceMeta — 全校学期注册系统 — Enkhtur Yalalt</title>
+    <meta name="description" content="学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。" />
+    <link rel="canonical" href="https://yangaote.github.io/zh/projects/facemeta/" />
+    <link rel="alternate" hreflang="en" href="https://yangaote.github.io/projects/facemeta/" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://yangaote.github.io/zh/projects/facemeta/" />
+    <link rel="alternate" hreflang="x-default" href="https://yangaote.github.io/projects/facemeta/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Enkhtur Yalalt" />
+    <meta property="og:title" content="FaceMeta — 全校学期注册系统 — Enkhtur Yalalt" />
+    <meta property="og:description" content="学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。" />
+    <meta property="og:url" content="https://yangaote.github.io/zh/projects/facemeta/" />
+    <meta property="og:image" content="https://yangaote.github.io/og/project-facemeta-zh.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FaceMeta — 全校学期注册系统 — Enkhtur Yalalt" />
+    <meta name="twitter:description" content="学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。" />
+    <meta name="twitter:image" content="https://yangaote.github.io/og/project-facemeta-zh.png" />
+
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />    <script type="application/ld+json">
+      {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yangaote.github.io/#person",
+      "name": "Enkhtur Yalalt",
+      "alternateName": [
+        "杨特",
+        "Энхтүр Ялалт"
+      ],
+      "url": "https://yangaote.github.io",
+      "email": "mailto:yalalt.enkhtur@gmail.com",
+      "jobTitle": "哈工大（深圳）计算机科学与技术专业本科生，在校内部署了人脸识别与学期注册系统，关注可信、以数据为中心的人工智能。",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "哈尔滨工业大学（深圳）"
+      },
+      "knowsAbout": [
+        "鲁棒与可信的人脸识别",
+        "检索增强生成与大模型应用",
+        "应用系统与后端工程"
+      ],
+      "sameAs": [
+        "https://github.com/YangAoTe",
+        "https://www.linkedin.com/in/yalalt-enkhtur"
+      ]
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "FaceMeta — 全校学期注册系统",
+      "description": "学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。",
+      "programmingLanguage": [
+        "Python",
+        "InsightFace",
+        "ONNX Runtime",
+        "Flask",
+        "Docker",
+        "SQLite",
+        "Kotlin",
+        "CameraX",
+        "ML Kit"
+      ],
+      "author": {
+        "@id": "https://yangaote.github.io/#person"
+      },
+      "inLanguage": "zh-Hans"
+    }
+  ]
+}
+    </script>  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <div class="page">
+      <header class="masthead">
+        <nav class="topnav" aria-label="主导航">
+            <a href="/zh/">首页</a>
+            <a href="/zh/projects/" aria-current="page">项目</a>            <a href="/projects/facemeta/" hreflang="en" lang="en">English</a>          </nav>
+      </header>
+
+      <main id="main">
+<article class="wrap">
+  <header class="case-head">
+    <p class="small"><a href="/zh/projects/">全部项目</a></p>
+    <h1>FaceMeta — 全校学期注册系统</h1>
+    <div class="case-meta">
+      <span>后端与识别方案设计 · 2026 – 至今</span>
+      <span>Python, InsightFace, ONNX Runtime, Flask, Docker, SQLite, Kotlin, CameraX, ML Kit</span>
+    </div>
+  </header>
+
+  <figure class="demo">    <div class="demo__frame"><span>演示动图</span></div>
+    <figcaption>此处放置该项目的演示录屏。</figcaption>  </figure>
+
+  <div class="prose">
+    <h2 id="_1">我做了什么</h2>
+<p>我负责学期复注册的识别与注册后端。检测运行在 Android 终端（Kotlin），识别、防伪与名册比对只在 Docker 中的 GPU 服务器上运行，终端不保存任何人脸特征。匹配要求余弦距离 ≤ 0.60，且比次优候选至少优出 0.10；注册是幂等的，每次判定都写入只可追加的审计日志。系统已于 2026 年秋季学期面向国际学生上线，并将从 2027 年春季学期起覆盖全体学生。</p>
+<h2 id="_2">我学到了什么</h2>
+<p>没有"差距"约束的最近邻匹配，等于在两个相似的人之间掷硬币——单靠阈值解决不了，必须看差距。我也认识到幂等是数据模型问题：在 HTTP 层去重，一旦数据库已写入而响应超时就会失效，因此（学生、学期）的自然键应当写进 schema。</p>
+  </div>
+
+  <p class="small">代码可应要求提供  </p>
+</article>
+      </main>
+
+      <footer class="foot">
+        <span>© Enkhtur Yalalt · 杨特</span>
+        <span><a href="mailto:yalalt.enkhtur@gmail.com">yalalt.enkhtur@gmail.com</a></span>
+        <span>本站为纯静态页面：无统计脚本、无 Cookie、无第三方资源。</span>
+      </footer>
+    </div>
+  </body>
+</html>

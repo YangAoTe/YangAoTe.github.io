@@ -1,0 +1,444 @@
+# =============================================================================
+# profile.yaml — the single source of truth for the site, the HTML CV, both PDFs
+# and all structured data. Edit here; never hard-code a fact in a template.
+#
+# Every human-readable string is { en, zh }.
+# A number that no source establishes must be written as a TODO (see README).
+# =============================================================================
+
+basics:
+  name: Enkhtur Yalalt
+  nameZh: 杨特
+  nameNative: Энхтүр Ялалт
+  label:
+    en: Computer Science undergraduate at HITSZ building production face-recognition and LLM systems — working on trustworthy, data-centric AI.
+    zh: 哈工大（深圳）计算机科学与技术专业本科生，在校内部署了人脸识别与学期注册系统，关注可信、以数据为中心的人工智能。
+  summary:
+    en: >-
+      I build face-recognition systems that campus administrators use. I
+      proposed one after watching staff verify student identity by hand, then
+      designed, built and deployed it; it now runs semester re-registration for
+      international students, and from Spring 2027 for every student on campus.
+      Ranked 2/137 in my major (top 1.5%).
+    zh: 我在校园里开发了管理员日常使用的人脸识别系统：看到人工核验学生身份的效率问题后主动提出方案，并独立完成设计、开发与部署。该系统目前承担国际学生的学期复注册，并将从 2027 年春季学期起覆盖全体在校学生。专业排名 2/137（前 1.5%）。
+  email: yalalt.enkhtur@gmail.com
+  url: https://yangaote.github.io
+  location:
+    en: Shenzhen, China
+    zh: 中国 · 深圳
+  photo: /assets/img/portrait.jpg
+  photoAlt:
+    en: Portrait of Enkhtur Yalalt
+    zh: Enkhtur Yalalt 的证件照
+  profiles:
+    - network: GitHub
+      username: YangAoTe
+      url: https://github.com/YangAoTe
+    - network: LinkedIn
+      username: yalalt-enkhtur
+      url: https://www.linkedin.com/in/yalalt-enkhtur
+  interests:
+    - en: Robust and trustworthy face recognition
+      zh: 鲁棒与可信的人脸识别
+    - en: Retrieval-augmented generation and LLM applications
+      zh: 检索增强生成与大模型应用
+    - en: Applied systems and backend engineering
+      zh: 应用系统与后端工程
+
+education:
+  - institution:
+      en: Harbin Institute of Technology, Shenzhen
+      zh: 哈尔滨工业大学（深圳）
+    institutionShort: HITSZ
+    area:
+      en: Computer Science and Technology
+      zh: 计算机科学与技术
+    studyType:
+      en: B.Eng.
+      zh: 工学学士
+    start: 2024-09
+    end: 2028-06
+    endExpected: true
+    location:
+      en: Shenzhen, China
+      zh: 中国 · 深圳
+    gpa: "3.6"
+    gpaScale: "4.0"
+    rank: 2
+    cohort: 137
+    rankNote:
+      en: Rank 2 of 137, top 1.5% of the major
+      zh: 专业排名 2/137，前 1.5%
+    courses:
+      - { en: Data Structures, zh: 数据结构 }
+      - { en: Advanced Programming Languages, zh: 高级语言程序设计 }
+      - { en: Computer Networks, zh: 计算机网络 }
+      - { en: Database Systems, zh: 数据库系统 }
+      - { en: Object-Oriented Software Construction, zh: 面向对象软件构造 }
+      - { en: Software Architecture, zh: 软件架构 }
+      - { en: Machine Learning, zh: 机器学习 }
+      - { en: Artificial Intelligence, zh: 人工智能 }
+      - { en: Distributed Systems, zh: 分布式系统 }
+  - institution:
+      en: Ulaanbaatar Elite International School
+      zh: 乌兰巴托精英国际学校
+    institutionShort: UBEIS
+    area:
+      en: Cambridge AICE Diploma with Merit; GCE A Levels
+      zh: 剑桥 AICE 文凭（Merit）；GCE A Level
+    studyType:
+      en: Secondary education
+      zh: 高中
+    start: 2021-09
+    end: 2023-06
+    endExpected: false
+    location:
+      en: Ulaanbaatar, Mongolia
+      zh: 蒙古 · 乌兰巴托
+    rankNote:
+      en: English-medium, Cambridge curriculum
+      zh: 全英文授课，剑桥课程体系
+
+work:
+  - company:
+      en: Harbin Institute of Technology, Shenzhen — Faculty of Computing
+      zh: 哈尔滨工业大学（深圳）信息学部
+    position:
+      en: International Student Affairs Assistant
+      zh: 国际学生事务助理
+    kind: employment
+    start: 2025-09
+    end: 2026-07
+    location:
+      en: Shenzhen, China
+      zh: 中国 · 深圳
+    highlights:
+      - en: >-
+          Issued certificates, reviewed documents and maintained international
+          student records, keeping every request inside its deadline.
+        zh: 负责国际学生的证明开具、材料审核与档案管理，确保各项申请按期完成。
+      - en: >-
+          Saw that verifying student identity by hand was slow, proposed a
+          face-recognition solution, and built it myself — it is now in official
+          campus use for semester registration.
+        zh: 发现人工核验学生身份效率低，主动提出人脸识别方案并独立开发，该系统目前已在校园学期注册中正式使用。
+  - company:
+      en: HIT Shenzhen International Youth Club (HSIYC)
+      zh: 哈尔滨工业大学（深圳）国际青年俱乐部（HSIYC）
+    position:
+      en: Vice President
+      zh: 副主席
+    kind: leadership
+    start: 2026-09
+    end: null
+    location:
+      en: Shenzhen, China
+      zh: 中国 · 深圳
+    highlights:
+      - en: >-
+          Oversee departmental operations and cross-team coordination; represent
+          the club in partnerships with the university and external
+          organisations.
+        zh: 统筹社团各部门运营与跨部门协作，代表社团与学校及外部机构开展合作。
+  - company:
+      en: HIT Shenzhen International Youth Club (HSIYC)
+      zh: 哈尔滨工业大学（深圳）国际青年俱乐部（HSIYC）
+    position:
+      en: Head of Academic Support Department
+      zh: 学术支持部部长
+    kind: leadership
+    start: 2025-04
+    end: 2026-09
+    location:
+      en: Shenzhen, China
+      zh: 中国 · 深圳
+    highlights:
+      - en: >-
+          Ran the department's peer-tutoring programme: 20+ review sessions
+          across core courses, 1,000+ student attendances, and a tutor team
+          recruited and trained from scratch.
+        zh: 负责部门朋辈辅导项目：组织核心课程复习课 20 余场，累计参与 1,000 余人次，并从零招募、培训导师团队。
+      - en: >-
+          Built the department's brand and content, publishing bilingual
+          (Chinese–English) articles on the university's official WeChat account.
+        zh: 搭建部门品牌与内容体系，在校方微信公众号发布中英双语推文。
+  - company:
+      en: Smart Deal LLC
+      zh: Smart Deal LLC
+    position:
+      en: Sales Assistant
+      zh: 销售助理
+    kind: employment
+    start: 2023-06
+    end: 2024-05
+    location:
+      en: Ulaanbaatar, Mongolia
+      zh: 蒙古 · 乌兰巴托
+    highlights:
+      - en: >-
+          Demonstrated and sold products to walk-in customers, and managed
+          in-store inventory and assets.
+        zh: 向到店顾客演示并销售产品，负责门店库存与资产管理。
+
+projects:
+  - slug: facemeta
+    featured: true
+    name:
+      en: FaceMeta — Campus-Wide Semester Registration
+      zh: FaceMeta — 全校学期注册系统
+    tagline:
+      en: Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027.
+      zh: 学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。
+    period:
+      en: 2026 – present
+      zh: 2026 – 至今
+    role:
+      en: Backend and recognition design
+      zh: 后端与识别方案设计
+    stack: [Python, InsightFace, ONNX Runtime, Flask, Docker, SQLite, Kotlin, CameraX, ML Kit]
+    metrics:
+      - value: "≤ 0.60"
+        label: { en: Cosine distance gate, zh: 余弦距离阈值 }
+        context:
+          en: Plus a 0.10 margin over the second-best candidate
+          zh: 且须比次优候选至少优出 0.10
+        source: design
+      - value: "201 + 30"
+        label: { en: Automated tests, server + terminal, zh: 自动化测试，服务端 + 终端 }
+        context:
+          en: ≈13.9k lines Python and ≈3.7k lines Kotlin
+          zh: 约 1.39 万行 Python 与 3,700 行 Kotlin
+        source: repository
+      - value: Fall 2026
+        label: { en: Official deployment, zh: 正式上线 }
+        context:
+          en: Semester re-registration for international students; all students from Spring 2027
+          zh: 国际学生的学期复注册；2027 年春季学期起覆盖全体学生
+        source: deployment
+    links:
+      - label: { en: Code available on request, zh: 代码可应要求提供 }
+        onRequest: true
+    figure:
+      caption:
+        en: Registration terminal flow — detection on the terminal, matching on the GPU server.
+        zh: 注册终端流程 — 终端本地检测，GPU 服务器完成比对。
+      hint:
+        en: Terminal capture screen at 1080×1920 with the student's face blurred, plus one photo of a terminal in place.
+        zh: 1080×1920 的终端采集界面截图（学生面部需模糊），以及一张部署在注册点的终端实拍。
+
+  - slug: nomin
+    featured: true
+    name:
+      en: NOMIN — AI Research Assistant
+      zh: NOMIN — AI 学习助手
+    tagline:
+      en: A NotebookLM-style assistant that answers from course materials with slide-by-slide navigation and retrieval.
+      zh: 类 NotebookLM 的学习助手，基于课程资料检索作答，支持逐页讲解。
+    period:
+      en: Jan 2026 – present
+      zh: 2026.01 – 至今
+    role:
+      en: Backend and retrieval pipeline
+      zh: 后端与检索流程
+    stack: [Python, LLM API, RAG, Vector Search]
+    metrics:
+      - value: Finalist
+        label: { en: HIT's first AI Innovation Competition, zh: 哈工大首届人工智能创新大赛 }
+        context:
+          en: Harbin campus finals
+          zh: 哈尔滨校区总决赛
+        source: competition
+      - value: Multi-file
+        label: { en: Retrieval scope, zh: 检索范围 }
+        context:
+          en: Several course files queried at once, with formula and diagram walkthroughs
+          zh: 可同时检索多份课程文件，支持公式与图表讲解
+        source: implementation
+    links:
+      - label: { en: Code available on request, zh: 代码可应要求提供 }
+        onRequest: true
+    figure:
+      caption:
+        en: Assistant answering from an indexed course chapter.
+        zh: 助手基于已索引的课程章节作答。
+      hint:
+        en: Screenshot of the assistant answering a Computer Networks question, bilingual answer visible, 1440 px wide.
+        zh: 助手回答计算机网络问题的截图，需显示双语作答，宽度 1440 px。
+
+  - slug: aegis
+    featured: true
+    name:
+      en: Aegis — Financial Secure Agent
+      zh: Aegis — 金融智能体系统
+    tagline:
+      en: An agent orchestration layer kept strictly separate from a banking core, with tiered risk policy and single-use authorisation.
+      zh: 与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。
+    period:
+      en: 2026
+      zh: 2026
+    role:
+      en: Backend and architecture
+      zh: 后端与架构
+    stack: [Python, FastAPI, PostgreSQL, LangGraph, Pydantic, Docker, pytest]
+    metrics:
+      - value: "142"
+        label: { en: pytest cases passing, zh: 通过的 pytest 用例 }
+        context:
+          en: Plus ruff and mypy checks
+          zh: 另有 ruff 与 mypy 检查
+        source: repository
+      - value: "3"
+        label: { en: Risk tiers, zh: 风险等级 }
+        context:
+          en: Green, Yellow and Red, each with its own authorisation rules
+          zh: 绿、黄、红三级，各自对应不同的授权规则
+        source: design
+    links:
+      - label: { en: Repository, zh: 代码仓库 }
+        href: https://github.com/YangAoTe/FinSAO-Financial_Secure_Agent_Operation_System
+    figure:
+      caption:
+        en: Request path from the browser through the agent to the banking core.
+        zh: 从浏览器经智能体到银行核心的请求链路。
+      hint:
+        en: Architecture diagram or a screenshot of a Yellow-tier approval prompt, 1440 px wide, no account numbers visible.
+        zh: 架构图，或黄色风险等级授权界面的截图，宽度 1440 px，不得出现账户号码。
+
+awards:
+  - title:
+      en: Shenzhen Universiade Scholarship
+      zh: 深圳大运奖学金
+    date: "2026"
+    awarder:
+      en: Shenzhen municipal government
+      zh: 深圳市
+    context:
+      en: One of 105 students across Shenzhen
+      zh: 全市共 105 名学生获奖
+    featured: true
+  - title:
+      en: Guangdong Provincial Government Scholarship for International Students
+      zh: 广东省政府来粤留学生奖学金
+    date: "2025"
+    awarder:
+      en: Guangdong Provincial Government
+      zh: 广东省政府
+    context:
+      en: ¥10,000 award
+      zh: 奖金 ¥10,000
+    featured: true
+  - title:
+      en: International Star Student Award
+      zh: 国际学生卓越之星
+    date: "2025"
+    awarder:
+      en: Harbin Institute of Technology, Shenzhen
+      zh: 哈尔滨工业大学（深圳）
+    context:
+      en: University-wide academic award
+      zh: 校级学业荣誉
+    featured: true
+  - title:
+      en: Academic Scholarship, three consecutive years
+      zh: 学业奖学金（连续三年）
+    date: "2024, 2025, 2026"
+    awarder:
+      en: Harbin Institute of Technology, Shenzhen
+      zh: 哈尔滨工业大学（深圳）
+    context:
+      en: Top 1.5% of the major
+      zh: 专业前 1.5%
+    featured: true
+  - title:
+      en: Third Prize, 15th "Zhengda Cup" National Market Research Competition
+      zh: 第十五届"正大杯"全国大学生市场调查与分析大赛三等奖
+    date: "2025"
+    awarder:
+      en: National finals, international student track
+      zh: 全国总决赛 · 在华留学生组
+    context:
+      en: National-level award
+      zh: 国家级奖项
+    featured: true
+  - title:
+      en: Faculty Star, Faculty of Computing
+      zh: 信息学部之星
+    date: "2025"
+    awarder:
+      en: Faculty of Computing, HIT Shenzhen
+      zh: 哈尔滨工业大学（深圳）信息学部
+    context:
+      en: Faculty-level award for academic performance
+      zh: 学部级学业荣誉
+    featured: false
+  - title:
+      en: HSIYC Outstanding Leadership Award
+      zh: HSIYC 优秀领袖奖
+    date: "2026"
+    awarder:
+      en: HIT Shenzhen International Youth Club
+      zh: 哈尔滨工业大学（深圳）国际青年俱乐部
+    context:
+      en: For leading the Academic Support Department
+      zh: 因领导学术支持部工作而获奖
+    featured: false
+  - title:
+      en: Outstanding Student Cadre
+      zh: 优秀学生干部标兵
+    date: "2026"
+    awarder:
+      en: Harbin Institute of Technology, Shenzhen
+      zh: 哈尔滨工业大学（深圳）
+    context:
+      en: University-level award
+      zh: 校级荣誉
+    featured: false
+  - title:
+      en: Student Representative Speaker, 2025 International Students Orientation
+      zh: 2025 级国际学生开学典礼学生代表发言
+    date: "2025-09"
+    awarder:
+      en: Harbin Institute of Technology, Shenzhen
+      zh: 哈尔滨工业大学（深圳）
+    context:
+      en: Selected to deliver the welcome address to the incoming cohort
+      zh: 受邀向新生致辞
+    featured: false
+
+skills:
+  - name: { en: Languages, zh: 编程语言 }
+    keywords: [Python, Java, C++, SQL, LaTeX]
+  - name: { en: Backend, zh: 后端开发 }
+    keywords: [Flask, FastAPI, Gunicorn, REST APIs, PostgreSQL, SQLite, Docker, Nginx, Cloudflare Tunnel]
+  - name: { en: Vision and ML, zh: 视觉与机器学习 }
+    keywords: [PyTorch, OpenCV, InsightFace, ONNX Runtime, TensorRT, RAG]
+  - name: { en: Frontend and design, zh: 前端与设计 }
+    keywords: [React, UI/UX, Photoshop, Premiere Pro]
+  - name: { en: Engineering practice, zh: 工程实践 }
+    keywords: [Git, pytest, Linux, structured logging, performance profiling]
+
+languages:
+  - language: { en: Mongolian, zh: 蒙古语 }
+    fluency: { en: Native, zh: 母语 }
+  - language: { en: English, zh: 英语 }
+    fluency:
+      en: Fluent — Cambridge curriculum, all coursework in English
+      zh: 流利 — 剑桥课程体系，全部课程英文授课
+  - language: { en: Chinese, zh: 中文 }
+    fluency:
+      en: Elementary — ~1,000 characters, HSK 1–5 self-study
+      zh: 初级 — 约 1,000 汉字，自学 HSK 1–5
+
+volunteer:
+  - role: { en: Registration Day Volunteer, zh: 新生报到志愿者 }
+    organisation: { en: HIT Shenzhen, zh: 哈尔滨工业大学（深圳） }
+    date: "2025-09-03"
+    description:
+      en: On-site support for the incoming international intake.
+      zh: 为国际新生提供现场报到支持。
+  - role: { en: Organiser, Integration Bee Championship, zh: 积分大赛组织者 }
+    organisation: { en: HSIYC, zh: HSIYC 国际青年俱乐部 }
+    date: "2026-06"
+    description:
+      en: Recruited and trained 20 volunteers for a two-day mathematics competition.
+      zh: 为为期两天的数学竞赛招募并培训 20 名志愿者。

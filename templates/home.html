@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block main %}
+<section class="hero">
+  <div class="hero__text">
+    <h1>{{ profile.basics.name }}<span class="zh" lang="zh-Hans">{{ profile.basics.nameZh }}</span></h1>
+    <p class="hero__role">{% if lang == 'zh' %}{{ tr(profile.education[0].area, lang) }} · {{ tr(profile.education[0].studyType, lang) }}{% else %}{{ tr(profile.education[0].studyType, lang) }} in {{ tr(profile.education[0].area, lang) }}{% endif %}</p>
+    <p class="hero__affil">{{ tr(profile.education[0].institution, lang) }}</p>
+    <p class="hero__links">
+      {%- for p in profile.basics.profiles %}<a href="{{ p.url }}" rel="me">{{ p.network }}</a><span class="sep">·</span>{% endfor %}
+      <a href="mailto:{{ profile.basics.email }}">{{ ui.emailShort }}</a>
+    </p>
+  </div>
+  {%- if profile.basics.photo %}
+  <figure class="hero__figure">
+    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
+  </figure>
+  {%- endif %}
+</section>
+
+<hr />
+
+<div class="highlights">
+  {%- for h in highlights %}
+  <div class="highlight">
+    <span class="highlight__value">{{ h.value }}</span>
+    <span class="highlight__label">{{ tr(h.label, lang) }}</span>
+    <span class="highlight__note">{{ tr(h.note, lang) }}</span>
+  </div>
+  {%- endfor %}
+</div>
+
+<p class="lede wrap">{{ tr(profile.basics.summary, lang) }}</p>
+
+<section class="wrap">
+  <h2>{{ ui.selectedProjects }}</h2>
+  <div class="project-list">
+    {%- for p in projects %}
+    <div class="project">
+      <p class="project__title"><a href="/{{ '' if lang == 'en' else 'zh/' }}projects/{{ p.slug }}/">{{ tr(p.name, lang) }}</a></p>
+      <p class="project__desc">{{ tr(p.tagline, lang) }}</p>
+      <p class="project__meta">{{ tr(p.period, lang) }} · {{ p.metrics[0].value }} {{ tr(p.metrics[0].label, lang) }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>{{ ui.education }}</h2>
+  {%- for e in profile.education %}
+  <div class="entry">
+    <p class="entry__head">
+      <span class="entry__title">{% if e.gpa %}{% if lang == 'zh' %}{{ tr(e.area, lang) }} · {{ tr(e.studyType, lang) }}{% else %}{{ tr(e.studyType, lang) }} in {{ tr(e.area, lang) }}{% endif %}{% else %}{{ tr(e.area, lang) }}{% endif %}</span>
+      <span class="entry__when">{{ fmt_range(e.start, e.end, e.endExpected, lang, ui) }}</span>
+    </p>
+    <p class="entry__org">{{ tr(e.institution, lang) }}{% if e.gpa %} · GPA {{ e.gpa }}/{{ e.gpaScale }} · {{ tr(e.rankNote, lang) }}{% elif e.rankNote %} · {{ tr(e.rankNote, lang) }}{% endif %}</p>
+  </div>
+  {%- endfor %}
+</section>
+
+{%- for group in work_groups %}
+<section class="wrap">
+  <h2>{{ tr(group.title, lang) }}</h2>
+  {%- for w in group.entries %}
+  <div class="entry">
+    <p class="entry__head">
+      <span class="entry__title">{{ tr(w.position, lang) }}</span>
+      <span class="entry__when">{{ fmt_range(w.start, w.end, false, lang, ui) }}</span>
+    </p>
+    <p class="entry__org">{{ tr(w.company, lang) }}</p>
+    <ul>
+      {%- for h in w.highlights %}
+      <li>{{ tr(h, lang) }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  {%- endfor %}
+</section>
+{%- endfor %}
+
+<section class="wrap">
+  <h2>{{ ui.honorsAndAwards }}</h2>
+  <ul>
+    {%- for a in featured_awards %}
+    <li><strong>{{ tr(a.title, lang) }}</strong>, {{ tr(a.context, lang) }}, {{ fmt_date(a.date, lang) }}.</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>{{ ui.researchInterests }}</h2>
+  <ul>
+    {%- for i in profile.basics.interests %}
+    <li>{{ tr(i, lang) }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+
+<section class="wrap">
+  <h2>{{ ui.skills }}</h2>
+  <ul>
+    {%- for s in profile.skills %}
+    <li><strong>{{ tr(s.name, lang) }}:</strong> {{ s.keywords | join(', ') }}</li>
+    {%- endfor %}
+    {%- for l in profile.languages %}
+    <li><strong>{{ tr(l.language, lang) }}:</strong> {{ tr(l.fluency, lang) }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endblock %}
