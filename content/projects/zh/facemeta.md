@@ -4,4 +4,10 @@
 
 ## 我学到了什么
 
-Docker、InsightFace 库、网络与 Android 开发。
+计算机视觉：基于 InsightFace 的人脸检测、人脸识别、特征嵌入相似度与防伪。
+
+容器化、环境配置与部署：基于 Docker 部署服务端与工作终端。
+
+Android 开发：基于 Kotlin 的相机集成与端侧人脸检测。
+
+网络架构：Android 终端与后端服务在校园私有网络内的安全通信。

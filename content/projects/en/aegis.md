@@ -9,3 +9,4 @@ LLM Integration & Structured Output: Integrating JEV with LLMs and handling stru
 LLM Guardrails & Validation: Input/output validation, structured response enforcement, and handling untrusted model outputs.
 
 API Security & Trust Boundaries: Service isolation, controlled tool execution, and independent authorization at the banking core.
+

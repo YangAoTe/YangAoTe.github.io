@@ -12,15 +12,21 @@ build keeps them.
 **Rewritten, both languages**
 
 - Bio (`basics.summary`): new statement of direction — AI Safety, reward
-  hacking, ethics and theology, plus the FaceMeta deployment. The old
-  `2/137 (top 1.5%)` aside stays, now as a closing sentence.
-- Section label: "Junior in Computer Science and Technology".
+  hacking, ethics and theology, plus the FaceMeta deployment. The owner sent a
+  second version the same day, which adds the Reinforcement Learning paragraph;
+  that version is published. The rank sentence moved out of the bio.
+- Section label: "CS junior at HIT Shenzhen (2/118) …".
+- **Cohort corrected: 137 → 118** at the owner's word. The derived "top 1.5%"
+  claim was restated as "top 2%" wherever it sat beside the rank (education
+  note, home-page highlight, award context, both SEO descriptions): rank 2 of
+  118 is 1.69%, so "top 1.5%" no longer held. No rank claim appears in the bio.
 - Mongolian name spelling corrected to `Энхтөр Ялалт`.
 - Research interests replaced with three research directions (AI safety,
   computer vision for face recognition, AI cybersecurity).
 - All three case studies: "What I did" shortened, "What I learned" turned into
   named skill/lesson lists. Aegis and NOMIN now list what was learned as
-  labelled items rather than prose; FaceMeta's is a one-line tool list.
+  labelled items rather than prose; FaceMeta's four labelled items were added on
+  the second pass (computer vision, containerisation, Android, network).
 
 **Home-page structure**
 
@@ -37,6 +43,12 @@ build keeps them.
   language-aware (`，`/`。` on the Chinese page).
 - The footer stays. `docs/index.html` had lost it along with its closing tags,
   which read as an unfinished hand edit rather than a decision.
+
+**Recovered:** the owner's second edit began from an older copy of
+`profile.yaml`, which silently reverted the awards wording, the three research
+directions and the bullet removals. He confirmed that was not intended; the
+newer content was restored from the previous commit and his new label and bio
+re-applied on top.
 
 **English fixes** (typos only, meaning untouched): *delibrately → deliberately*,
 *accross → across*, *inspirted → inspired*, *Most notibly → Most notably*,

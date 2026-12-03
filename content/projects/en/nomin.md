@@ -9,3 +9,4 @@ Retrieval-Augmented Generation (RAG): Document ingestion, parsing, chunking, emb
 Vector Databases: Semantic search, similarity scoring, and vector index management using ChromaDB.
 
 LLM Inference & Runtime Configuration: Configuring local LLMs, model serving, and runtime environments & dependencies.
+

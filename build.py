@@ -346,7 +346,7 @@ def main() -> int:
         {
             "value": f"{profile['education'][0]['rank']}/{profile['education'][0]['cohort']}",
             "label": {"en": "Rank in major", "zh": "专业排名"},
-            "note": {"en": "Top 1.5% · HITSZ", "zh": "前 1.5% · 哈工大（深圳）"},
+            "note": {"en": "Top 2% · HITSZ", "zh": "前 2% · 哈工大（深圳）"},
         },
         {
             "value": "201 + 30",

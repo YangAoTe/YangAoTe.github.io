@@ -44,7 +44,7 @@
       ],
       "url": "https://yangaote.github.io",
       "email": "mailto:yalalt.enkhtur@gmail.com",
-      "jobTitle": "Junior in Computer Science and Technology",
+      "jobTitle": "CS junior at HIT Shenzhen (2/118) working toward research in AI safety and security, and building face-recognition and LLM systems that run in production.",
       "alumniOf": {
         "@type": "CollegeOrUniversity",
         "name": "Harbin Institute of Technology, Shenzhen"
@@ -110,7 +110,10 @@
     <h2 id="what-i-did">What I did</h2>
 <p>I built the recognition and registration backend for the new semester campus re-registration system. Detection runs on the Android worker terminal; recognition runs on a Docker containerised server within the school network, so the worker terminal never stores any facial data or runs any recognition computation. A match needs cosine distance ≤ 0.60 and a 0.10 margin over the second-best student, registration is idempotent, and every decision goes to an append-only audit log. It was tested live for international students in Fall 2026 and is set to cover all students on campus from Spring 2027.</p>
 <h2 id="what-i-learned">What I learned</h2>
-<p>Docker, InsightFace library, networking, Android development.</p>
+<p>Computer Vision: Face detection, face recognition, embedding similarity, and anti-spoofing using InsightFace.</p>
+<p>Containerization, Environment Configuration and Deployment: Docker-based deployment of server and workers.</p>
+<p>Android Development: Kotlin-based camera integration and on-device face detection.</p>
+<p>Network Architecture: Secure communication between Android terminals and backend services within a private campus network.</p>
   </div>
 
   <p class="small">Code available on request  </p>

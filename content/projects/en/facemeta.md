@@ -4,4 +4,10 @@ I built the recognition and registration backend for the new semester campus re-
 
 ## What I learned
 
-Docker, InsightFace library, networking, Android development.
+Computer Vision: Face detection, face recognition, embedding similarity, and anti-spoofing using InsightFace.
+
+Containerization, Environment Configuration and Deployment: Docker-based deployment of server and workers.
+
+Android Development: Kotlin-based camera integration and on-device face detection.
+
+Network Architecture: Secure communication between Android terminals and backend services within a private campus network.

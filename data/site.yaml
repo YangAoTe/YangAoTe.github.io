@@ -17,10 +17,10 @@ seo:
     home:
       en:
         title: Enkhtur Yalalt — Computer Science, HITSZ
-        description: CS undergraduate at HITSZ building production face-recognition and LLM systems. Ranked 2/137. Two campus systems in daily use.
+        description: CS undergraduate at HITSZ building production face-recognition and LLM systems. Ranked 2/118. Two campus systems in daily use.
       zh:
         title: Enkhtur Yalalt（杨特）— 哈工大（深圳）计算机
-        description: 哈工大（深圳）计算机科学与技术本科生，开发并部署了在用的校园人脸识别与学期注册系统，专业排名 2/137。
+        description: 哈工大（深圳）计算机科学与技术本科生，开发并部署了在用的校园人脸识别与学期注册系统，专业排名 2/118。
     projects:
       en:
         title: Projects — Enkhtur Yalalt
