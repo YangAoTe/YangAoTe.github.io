@@ -42,7 +42,7 @@
     <div class="project">
       <p class="project__title"><a href="/{{ '' if lang == 'en' else 'zh/' }}projects/{{ p.slug }}/">{{ tr(p.name, lang) }}</a></p>
       <p class="project__desc">{{ tr(p.tagline, lang) }}</p>
-      <p class="project__meta">{{ tr(p.period, lang) }} · {{ p.metrics[0].value }} {{ tr(p.metrics[0].label, lang) }}</p>
+      <p class="project__meta">{{ tr(p.period, lang) }}</p>
     </div>
     {%- endfor %}
   </div>

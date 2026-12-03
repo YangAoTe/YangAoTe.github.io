@@ -167,8 +167,8 @@ projects:
       en: Self-service semester re-registration on campus terminals — international students in Fall 2026, every student from Spring 2027.
       zh: 学生在校园终端自助完成每学期复注册——2026 年秋季学期服务国际学生，2027 年春季学期起覆盖全体学生。
     period:
-      en: 2026 – present
-      zh: 2026 – 至今
+      en: Aug 2026 – present
+      zh: 2026.08 – 至今
     role:
       en: Backend and recognition design
       zh: 后端与识别方案设计
@@ -251,8 +251,8 @@ projects:
       en: An agent orchestration layer kept strictly separate from a banking core, with tiered risk policy and single-use authorisation.
       zh: 与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。
     period:
-      en: 2026
-      zh: 2026
+      en: October 2026
+      zh: "2026.10"
     role:
       en: Backend and architecture
       zh: 后端与架构
