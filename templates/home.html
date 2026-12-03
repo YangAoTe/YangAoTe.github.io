@@ -12,9 +12,9 @@
     </p>
     <p class="hero__grad">{{ ui.graduation | replace('{year}', profile.education[0].end[:4]) }}</p>
   </div>
-  {%- if profile.basics.photo %}
+  {%- if profile.basics.photo and portrait_uri %}
   <figure class="hero__figure">
-    <img src="/assets/img/portrait.jpg?v=2" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" fetchpriority="high" />
+    <img src="{{ portrait_uri }}" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" fetchpriority="high" />
   </figure>
   {%- endif %}
 </section>

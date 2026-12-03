@@ -10,6 +10,7 @@ HTML, one CSS file, one small JS file, a self-hosted font and images.
 
 from __future__ import annotations
 
+import base64
 import json
 import re
 import shutil
@@ -342,6 +343,15 @@ def main() -> int:
     projects = profile["projects"]
     featured_awards = [a for a in profile["awards"] if a.get("featured")]
 
+    # The portrait is inlined: one 30 KB data URI instead of a second request,
+    # so the face cannot be lost to a blocked or failed image fetch.
+    portrait_uri = ""
+    portrait_path = ASSETS / "img" / "portrait.jpg"
+    if portrait_path.exists():
+        portrait_uri = "data:image/jpeg;base64," + base64.b64encode(
+            portrait_path.read_bytes()
+        ).decode()
+
     work_groups = [
         {
             "title": {"en": "Experience", "zh": "工作经历"},
@@ -378,6 +388,7 @@ def main() -> int:
             today=today,
             projects=projects,
             featured_awards=featured_awards,
+            portrait_uri=portrait_uri,
             work_groups=work_groups,
             **ctx,
         )
