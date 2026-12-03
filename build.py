@@ -111,11 +111,17 @@ MUTED = (86, 93, 102)
 PAPER = (255, 255, 255)
 
 
-def _font(size: int, bold: bool = False, cjk: bool = False):
+def _font(size: int, bold: bool = False, cjk: bool = False, sans: bool = False):
     from PIL import ImageFont
 
     if cjk:
         candidates = ["C:/Windows/Fonts/simsun.ttc", "C:/Windows/Fonts/msyh.ttc"]
+    elif sans:
+        candidates = [
+            "C:/Windows/Fonts/arialbd.ttf" if bold else "C:/Windows/Fonts/arial.ttf",
+            "C:/Windows/Fonts/segoeuib.ttf" if bold else "C:/Windows/Fonts/segoeui.ttf",
+            "C:/Windows/Fonts/helveticab.ttf" if bold else "C:/Windows/Fonts/helvetica.ttf",
+        ]
     else:
         candidates = [
             "C:/Windows/Fonts/timesbd.ttf" if bold else "C:/Windows/Fonts/times.ttf",
@@ -178,22 +184,23 @@ def make_favicon(docs: Path) -> None:
     from PIL import Image, ImageDraw
 
     size = 512
-    img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    img = Image.new("RGB", (size, size), PAPER)
     draw = ImageDraw.Draw(img)
-    draw.rounded_rectangle([0, 0, size, size], radius=112, fill=ACCENT)
-    f = _font(250, bold=True)
-    text = "EY"
+    f = _font(340, bold=True, sans=True)
+    text = "Y"
     bbox = draw.textbbox((0, 0), text, font=f)
     w, h = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    draw.text(((size - w) / 2 - bbox[0], (size - h) / 2 - bbox[1]), text, font=f, fill=PAPER)
+    draw.text(
+        ((size - w) / 2 - bbox[0], (size - h) / 2 - bbox[1]), text, font=f, fill=INK
+    )
     img.save(docs / "apple-touch-icon.png", optimize=True)
     img.resize((32, 32), Image.LANCZOS).save(docs / "favicon-32.png", optimize=True)
 
 
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Enkhtur Yalalt">
-  <rect width="64" height="64" rx="14" fill="#1b5fbe"/>
-  <text x="32" y="43" font-family="system-ui, sans-serif" font-size="28" font-weight="700"
-        fill="#ffffff" text-anchor="middle">EY</text>
+  <rect width="64" height="64" fill="#ffffff"/>
+  <text x="32" y="47" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="700"
+        fill="#1a1a1a" text-anchor="middle">Y</text>
 </svg>
 """
 
