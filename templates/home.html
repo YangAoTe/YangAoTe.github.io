@@ -2,6 +2,11 @@
 
 {% block main %}
 <section class="hero">
+  {%- if profile.basics.photo and portrait_uri %}
+  <figure class="hero__figure">
+    <img src="{{ portrait_uri }}" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" fetchpriority="high" />
+  </figure>
+  {%- endif %}
   <div class="hero__text">
     <h1>{{ profile.basics.name }}<span class="zh" lang="zh-Hans">{{ profile.basics.nameZh }}</span></h1>
     <p class="hero__role">{% if lang == 'zh' %}{{ tr(profile.education[0].area, lang) }} · {{ tr(profile.education[0].studyType, lang) }}{% else %}{{ tr(profile.education[0].studyType, lang) }} in {{ tr(profile.education[0].area, lang) }}{% endif %}</p>
@@ -12,11 +17,6 @@
     </p>
     <p class="hero__grad">{{ ui.graduation | replace('{year}', profile.education[0].end[:4]) }}</p>
   </div>
-  {%- if profile.basics.photo and portrait_uri %}
-  <figure class="hero__figure">
-    <img src="{{ portrait_uri }}" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" fetchpriority="high" />
-  </figure>
-  {%- endif %}
 </section>
 
 <section class="wrap">
@@ -50,42 +50,39 @@
 
 <section class="wrap">
   <h2>{{ ui.education }}</h2>
-  {%- for e in profile.education %}
-  <div class="entry">
-    <p class="entry__head">
-      <span class="entry__title">{% if e.gpa %}{% if lang == 'zh' %}{{ tr(e.area, lang) }} · {{ tr(e.studyType, lang) }}{% else %}{{ tr(e.studyType, lang) }} in {{ tr(e.area, lang) }}{% endif %}{% else %}{{ tr(e.area, lang) }}{% endif %}</span>
-      <span class="entry__when">{{ fmt_range(e.start, e.end, e.endExpected, lang, ui) }}</span>
-    </p>
-    <p class="entry__org">{{ tr(e.institution, lang) }}{% if e.gpa %} · GPA {{ e.gpa }}/{{ e.gpaScale }} · {{ tr(e.rankNote, lang) }}{% elif e.rankNote %} · {{ tr(e.rankNote, lang) }}{% endif %}</p>
-  </div>
-  {%- endfor %}
+  <ul class="list">
+    {%- set comma = '，' if lang == 'zh' else ', ' %}
+    {%- set fullstop = '。' if lang == 'zh' else '.' %}
+    {%- for e in profile.education %}
+    <li><strong>{% if e.gpa %}{% if lang == 'zh' %}{{ tr(e.area, lang) }} · {{ tr(e.studyType, lang) }}{% else %}{{ tr(e.studyType, lang) }} in {{ tr(e.area, lang) }}{% endif %}{% else %}{{ tr(e.area, lang) }}{% endif %}</strong>{{ comma }}{{ tr(e.institution, lang) }}{% if e.gpa %} · GPA {{ e.gpa }}/{{ e.gpaScale }} · {{ tr(e.rankNote, lang) }}{% elif e.rankNote %} · {{ tr(e.rankNote, lang) }}{% endif %}{{ comma }}{{ fmt_range(e.start, e.end, e.endExpected, lang, ui) }}{{ fullstop }}</li>
+    {%- endfor %}
+  </ul>
 </section>
 
 {%- for group in work_groups %}
 <section class="wrap">
   <h2>{{ tr(group.title, lang) }}</h2>
-  {%- for w in group.entries %}
-  <div class="entry">
-    <p class="entry__head">
-      <span class="entry__title">{{ tr(w.position, lang) }}</span>
-      <span class="entry__when">{{ fmt_range(w.start, w.end, false, lang, ui) }}</span>
-    </p>
-    <p class="entry__org">{{ tr(w.company, lang) }}</p>
-    {%- if w.highlights %}
-    <ul>
-      {%- for h in w.highlights %}
-      <li>{{ tr(h, lang) }}</li>
-      {%- endfor %}
-    </ul>
-    {%- endif %}
-  </div>
-  {%- endfor %}
+  <ul class="list">
+    {%- set comma = '，' if lang == 'zh' else ', ' %}
+    {%- set fullstop = '。' if lang == 'zh' else '.' %}
+    {%- for w in group.entries %}
+    <li><strong>{{ tr(w.position, lang) }}</strong>{{ comma }}{{ tr(w.company, lang) }}{{ comma }}{{ fmt_range(w.start, w.end, false, lang, ui) }}{{ fullstop }}
+      {%- if w.highlights %}
+      <ul>
+        {%- for h in w.highlights %}
+        <li>{{ tr(h, lang) }}</li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </li>
+    {%- endfor %}
+  </ul>
 </section>
 {%- endfor %}
 
 <section class="wrap">
   <h2>{{ ui.honorsAndAwards }}</h2>
-  <ul class="awards">
+  <ul class="list">
     {%- set comma = '，' if lang == 'zh' else ', ' %}
     {%- set fullstop = '。' if lang == 'zh' else '.' %}
     {%- for a in featured_awards %}

@@ -178,19 +178,12 @@ blockquote {
 /* --- Hero --------------------------------------------------------------- */
 .hero {
   display: grid;
-  /* text | portrait | empty column: the portrait sits 8rem in from the
-     measure's right edge instead of hanging at the edge. */
-  grid-template-columns: minmax(0, 1fr) 8.5rem 8rem;
-  gap: 1.8rem;
+  /* portrait | text */
+  grid-template-columns: 8.5rem minmax(0, 1fr);
+  gap: 2rem;
   align-items: start;
   max-width: var(--measure);
   padding: 1.8rem 0 0.4rem;
-}
-
-@media (max-width: 47.99rem) {
-  .hero {
-    grid-template-columns: minmax(0, 1fr) 8.5rem;
-  }
 }
 
 .hero__text {
@@ -235,8 +228,7 @@ blockquote {
 }
 
 .hero__figure {
-  margin: 0 0 0.9rem;
-  justify-self: end;
+  margin: 0;
 }
 
 .hero__figure img {
@@ -245,52 +237,15 @@ blockquote {
   height: auto;
 }
 
-/* --- Entries ------------------------------------------------------------ */
-.entry {
-  margin: 0 0 0.8rem;
-}
-
-.entry:last-child {
-  margin-bottom: 0;
-}
-
-.entry__head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.5rem 1.2rem;
-  flex-wrap: wrap;
-  margin: 0 0 0.15rem;
-}
-
-.entry__title {
-  font-weight: 700;
-  font-size: 1.05rem;
-}
-
-.entry__when {
-  color: var(--muted);
+/* --- Lists -------------------------------------------------------------- */
+/* One list style for Research Interests, Education, Experience, Leadership
+   and Honors: 16 px, one bullet per item, bold lead. */
+.list {
   font-size: 1rem;
-  white-space: nowrap;
 }
 
-.entry__org {
-  color: var(--muted);
-  font-size: 1rem;
-  margin: 0 0 0.2rem;
-}
-
-.entry ul {
-  margin-top: 0.35rem;
-}
-
-.entry ul li {
-  margin-bottom: 0.25rem;
-}
-
-/* --- Awards ------------------------------------------------------------- */
-.awards {
-  font-size: 1rem;
+.list li {
+  margin-bottom: 0.35rem;
 }
 
 /* --- Projects ----------------------------------------------------------- */
@@ -489,6 +444,8 @@ caption {
   }
 
   .hero {
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1.2rem;
     padding-top: 1.4rem;
   }
 
@@ -537,7 +494,7 @@ caption {
     break-after: avoid;
   }
 
-  .entry,
+  .list li,
   .project,
   figure,
   table {
@@ -549,8 +506,8 @@ caption {
   }
 
   .hero__figure {
-    float: right;
-    margin-left: 8mm;
+    float: left;
+    margin-right: 8mm;
   }
 
   .hero__figure img {
