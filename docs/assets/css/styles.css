@@ -74,15 +74,15 @@ h1 .zh {
 }
 
 h2 {
-  font-size: 1.3rem;
-  margin: 2.1rem 0 0.7rem;
-  padding-bottom: 0.25rem;
+  font-size: calc(1.3rem + 2px);
+  margin: 2rem 0 0.45rem;
+  padding-bottom: 0.2rem;
   border-bottom: 1px solid var(--rule);
 }
 
 h3 {
-  font-size: 1.05rem;
-  margin: 1.4rem 0 0.3rem;
+  font-size: calc(1.05rem + 2px);
+  margin: 1.4rem 0 0.2rem;
 }
 
 p {
@@ -177,11 +177,8 @@ blockquote {
 
 /* --- Hero --------------------------------------------------------------- */
 .hero {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 8.5rem;
-  gap: 1.8rem;
-  align-items: start;
-  padding: 2.2rem 0 1rem;
+  display: block;
+  padding: 1.8rem 0 0.4rem;
 }
 
 .hero__text {
@@ -220,7 +217,7 @@ blockquote {
 }
 
 .hero__figure {
-  margin: 0;
+  margin: 0 0 0.9rem;
   justify-self: end;
 }
 
@@ -469,8 +466,6 @@ caption {
   }
 
   .hero {
-    grid-template-columns: minmax(0, 1fr) 6rem;
-    gap: 1rem;
     padding-top: 1.4rem;
   }
 

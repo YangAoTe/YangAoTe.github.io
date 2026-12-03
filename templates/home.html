@@ -2,6 +2,11 @@
 
 {% block main %}
 <section class="hero">
+  {%- if profile.basics.photo %}
+  <figure class="hero__figure">
+    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
+  </figure>
+  {%- endif %}
   <div class="hero__text">
     <h1>{{ profile.basics.name }}<span class="zh" lang="zh-Hans">{{ profile.basics.nameZh }}</span></h1>
     <p class="hero__role">{% if lang == 'zh' %}{{ tr(profile.education[0].area, lang) }} · {{ tr(profile.education[0].studyType, lang) }}{% else %}{{ tr(profile.education[0].studyType, lang) }} in {{ tr(profile.education[0].area, lang) }}{% endif %}</p>
@@ -11,14 +16,7 @@
       <a href="mailto:{{ profile.basics.email }}">{{ ui.emailShort }}</a>
     </p>
   </div>
-  {%- if profile.basics.photo %}
-  <figure class="hero__figure">
-    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
-  </figure>
-  {%- endif %}
 </section>
-
-<hr />
 
 <section class="wrap">
   <h2>{{ ui.bio }}</h2>
