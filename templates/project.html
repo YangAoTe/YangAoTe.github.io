@@ -12,7 +12,12 @@
   </header>
 
   <figure class="demo">
-    {%- if demo %}
+    {%- if video %}
+    <video src="{{ video }}" controls preload="metadata" loop muted playsinline
+           aria-label="{{ ui.demoAlt }} {{ tr(project.name, lang) }}">
+      <a href="{{ video }}">{{ tr(project.name, lang) }}</a>
+    </video>
+    {%- elif demo %}
     <img src="{{ demo }}" alt="{{ ui.demoAlt }} {{ tr(project.name, lang) }}" loading="lazy" />
     {%- else %}
     <div class="demo__frame"><span>{{ ui.demoLabel }}</span></div>

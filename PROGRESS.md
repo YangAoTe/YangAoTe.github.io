@@ -83,6 +83,22 @@ UI/UX, but `role` in `profile.yaml` still says "Backend and retrieval pipeline".
 
 `python build.py` emits 11 pages; `python scripts/check_site.py` passes.
 
+## 2026-12-03 — Demo videos, and a split size budget
+
+The FaceMeta recording arrived as a 159 MB GIF; it was shrunk to a 1.75 MB GIF
+and published, then replaced by the owner's MP4s (`facemeta.mp4`,
+`nomin.mp4`), which are smoother and smaller per second.
+
+- `build.py` now looks for `assets/img/<slug>.mp4`, then `.webm`, then `.gif`,
+  and `templates/project.html` renders a `<video controls preload="metadata"
+  loop muted playsinline>` when a video exists.
+- `check_site.py` splits the weight gate: **page weight 2.5 MB** (HTML, CSS,
+  images — everything a reader downloads) and **media 25 MB** (mp4/webm/gif).
+  Counting a 15 MB video inside the old 2.5 MB total would have failed every
+  build; the split keeps the intent of the gate instead of raising it wholesale.
+- README's "add a demo" section now leads with video and treats GIF as a
+  fallback.
+
 ## 2026-12-02 — The CV removed entirely
 
 The owner found sensitive information in his CV document after it had been

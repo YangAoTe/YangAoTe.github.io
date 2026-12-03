@@ -23,13 +23,17 @@ request; any CV document is kept private and shared directly.
 Each project page is deliberately short: a title, a slot for a demo GIF, and two
 paragraphs — **What I did** and **What I learned**.
 
-## Add a project demo GIF
+## Add a project demo
 
-Drop a file at `assets/img/<slug>.gif` (slugs are `facemeta`, `nomin`,
-`aegis`) and rebuild. The empty "GIF demo" frame on that project's page is
-replaced by the animation automatically. Keep it under ~2 MB and about
-1000 px wide. If you would rather use a still, name it `.gif` anyway or point
-`media` at a PNG — the template only checks for the `.gif` path.
+Drop `assets/img/<slug>.mp4` (slug: `facemeta`, `nomin`, `aegis`) and rebuild;
+the empty "GIF demo" frame on that page becomes a video player. A `.webm` is
+used if there is no `.mp4`, and a `.gif` is still accepted as a last resort —
+the template checks `.mp4` → `.webm` → `.gif`.
+
+Video is preferred: a 30-second screen recording is a few hundred KB to a few
+MB, while the same clip as a GIF is 10–100× larger and drops frames. The player
+uses `preload="metadata"`, so nothing downloads until the visitor presses play.
+Keep a recording under ~10 MB; the checker allows 25 MB of media in total.
 
 ## How it fits together
 

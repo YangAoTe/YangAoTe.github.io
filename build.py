@@ -451,8 +451,17 @@ def main() -> int:
                 "yangaote.github.io",
                 cjk=(lang == "zh"),
             )
+            video = next(
+                (
+                    f"/assets/img/{slug}{ext}"
+                    for ext in (".mp4", ".webm")
+                    if (ASSETS / "img" / f"{slug}{ext}").exists()
+                ),
+                None,
+            )
             render("project.html", alt[lang], lang, "project", seo, alt, og,
                    project=p, body=parse_content(slug, lang),
+                   video=video,
                    demo=(f"/assets/img/{slug}.gif" if (ASSETS / "img" / f"{slug}.gif").exists() else None))
 
     # 404 (English, with a Chinese block inside)

@@ -305,6 +305,15 @@ figcaption {
   border: 1px solid var(--rule);
 }
 
+.demo video {
+  display: block;
+  max-width: 100%;
+  max-height: 34rem;
+  height: auto;
+  border: 1px solid var(--rule);
+  background: #f7f7f5;
+}
+
 .demo__frame {
   display: grid;
   place-items: center;
