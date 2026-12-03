@@ -53,6 +53,7 @@ ui:
     emailShort: Email
     details: Details
     shortBio: Short Bio
+    bio: Bio
     researchInterests: Research Interests
     honorsAndAwards: Honors and Awards
     demoLabel: GIF demo
@@ -120,6 +121,7 @@ ui:
     emailShort: 电子邮件
     details: 详情
     shortBio: 简介
+    bio: 简介
     researchInterests: 研究方向
     honorsAndAwards: 荣誉与奖项
     demoLabel: 演示动图

@@ -14,7 +14,7 @@ column, hairline rules between sections. No cards, no icons, no ornament, no
 colour accent — the only decoration is a line.
 
 The home page runs: hero with name, degree, affiliation and one line of links
-(**GitHub · LinkedIn · Email**), research interests, a short bio, then Selected
+(**GitHub · LinkedIn · Email**), then Bio, Research Interests, Selected
 Projects, Education, Experience, Leadership, Honors and Awards.
 
 There is **no CV page and no CV PDF** on this site. Both were removed on
@@ -70,8 +70,10 @@ Push to `main` and GitHub Pages redeploys in about a minute.
 3. Run `python build.py`, then `python scripts/check_site.py`.
 4. Commit and push.
 
-Chinese strings must stay on **one YAML line**. A folded block (`>-`) joins the
-lines with a space, which inserts a stray gap into Chinese prose.
+Chinese strings must stay on **one YAML line** per paragraph. A folded block
+(`>-`) joins the lines with a space, which inserts a stray gap into Chinese
+prose. A multi-paragraph value (the bio) uses a literal block (`|-`) with a
+blank line between paragraphs; the template splits on blank lines.
 
 ## Add a project
 

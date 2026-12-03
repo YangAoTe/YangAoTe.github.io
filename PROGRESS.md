@@ -50,6 +50,19 @@ build keeps them.
 - The footer stays. `docs/index.html` had lost it along with its closing tags,
   which read as an unfinished hand edit rather than a decision.
 
+**Third pass (same day)**
+
+- The bio has its own heading (`Bio` / `简介`) and now sits above Research
+  Interests, which moved down from the strip's old slot.
+- The bio is two paragraphs. `home.html` splits `basics.summary` on blank lines
+  and emits one `<p class="lede">` per paragraph; the Chinese side switched to a
+  literal block (`|-`) so the paragraph break survives without a stray space.
+- Selected Projects: the double rule under the "Selected Projects" heading is
+  gone (`.project-list` no longer draws a top border) and the last project
+  (Aegis) no longer draws a bottom rule.
+- The gap between an entry's bold title line and the line beneath it (Education,
+  Experience, Leadership) went from 0.8 rem to 0.15 rem.
+
 **Recovered:** the owner's second edit began from an older copy of
 `profile.yaml`, which silently reverted the awards wording, the three research
 directions and the bullet removals. He confirmed that was not intended; the

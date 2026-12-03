@@ -21,6 +21,13 @@
 <hr />
 
 <section class="wrap">
+  <h2>{{ ui.bio }}</h2>
+  {%- for para in tr(profile.basics.summary, lang).split('\n') if para.strip() %}
+  <p class="lede">{{ para.strip() }}</p>
+  {%- endfor %}
+</section>
+
+<section class="wrap">
   <h2>{{ ui.researchInterests }}</h2>
   <ul>
     {%- for i in profile.basics.interests %}
@@ -28,8 +35,6 @@
     {%- endfor %}
   </ul>
 </section>
-
-<p class="lede wrap">{{ tr(profile.basics.summary, lang) }}</p>
 
 <section class="wrap">
   <h2>{{ ui.selectedProjects }}</h2>

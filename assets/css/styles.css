@@ -245,6 +245,7 @@ blockquote {
   justify-content: space-between;
   gap: 0.5rem 1.2rem;
   flex-wrap: wrap;
+  margin: 0 0 0.15rem;
 }
 
 .entry__title {
@@ -273,13 +274,13 @@ blockquote {
 }
 
 /* --- Projects ----------------------------------------------------------- */
-.project-list {
-  border-top: 1px solid var(--rule);
-}
-
 .project {
   padding: 1rem 0;
   border-bottom: 1px solid var(--rule);
+}
+
+.project:last-child {
+  border-bottom: 0;
 }
 
 .project__title {

@@ -52,9 +52,11 @@ Both must pass before a commit. `build.py` needs Python 3.11+ with `jinja2`,
 - **No JavaScript.** The site ships none and should keep shipping none.
 - Every page exists twice: English at the root, Chinese under `/zh/`. Both must
   keep `hreflang` (`en`, `zh-Hans`, `x-default`) and a canonical URL.
-- Chinese strings in `data/profile.yaml` must sit on a single line; a folded
-  block (`>-`) inserts a space between the lines and breaks Chinese prose.
-- Home-page section order: Research Interests, the bio, Selected Projects,
+- Chinese strings in `data/profile.yaml` must sit on a single line per paragraph;
+  a folded block (`>-`) inserts a space between the lines and breaks Chinese
+  prose. For a multi-paragraph value use a literal block (`|-`) with a blank
+  line between paragraphs, each paragraph still on one line.
+- Home-page section order: Bio, Research Interests, Selected Projects,
   Education, Experience, Leadership, Honors and Awards. No statistics strip,
   no Skills section.
 - Commit messages: `feat:`, `fix:`, `content:`, `docs:`, `style:`, `a11y:`.
