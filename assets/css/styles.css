@@ -324,6 +324,8 @@ figcaption {
 }
 
 .demo-row .demo {
+  flex: 0 1 auto;
+  min-width: 0;
   margin: 0;
   max-width: none;
 }
@@ -333,6 +335,7 @@ figcaption {
   height: 30rem;
   width: auto;
   max-width: 100%;
+  object-fit: contain;
 }
 
 .demo__frame {
@@ -483,14 +486,9 @@ caption {
     width: 6rem;
   }
 
-  .demo-row {
-    flex-direction: column;
-  }
-
   .demo-row video,
   .demo-row .demo img {
-    height: auto;
-    width: 100%;
+    height: 22rem;
   }
 }
 
