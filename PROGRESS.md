@@ -2,6 +2,55 @@
 
 Memory for this project. Newest state first.
 
+## 2026-12-03 — Owner rewrite, translated into Chinese
+
+The owner rewrote the English copy and asked for the Chinese side to match.
+Some of his edits had been typed into the generated `docs/index.html`; they are
+folded into `data/profile.yaml` and `templates/home.html` here, so the next
+build keeps them.
+
+**Rewritten, both languages**
+
+- Bio (`basics.summary`): new statement of direction — AI Safety, reward
+  hacking, ethics and theology, plus the FaceMeta deployment. The old
+  `2/137 (top 1.5%)` aside stays, now as a closing sentence.
+- Section label: "Junior in Computer Science and Technology".
+- Mongolian name spelling corrected to `Энхтөр Ялалт`.
+- Research interests replaced with three research directions (AI safety,
+  computer vision for face recognition, AI cybersecurity).
+- All three case studies: "What I did" shortened, "What I learned" turned into
+  named skill/lesson lists. Aegis and NOMIN now list what was learned as
+  labelled items rather than prose; FaceMeta's is a one-line tool list.
+
+**Home-page structure**
+
+- Experience and Leadership entries no longer carry bullet highlights. The
+  `highlights` blocks were removed from `data/profile.yaml` and the template
+  now renders the list only if one exists.
+- The Skills section is no longer rendered. `skills` and `languages` stay in
+  `data/profile.yaml` (facts are kept, nothing is invented); the section can be
+  restored by re-adding it to `templates/home.html`.
+- Honors and Awards reworded: the Universiade scholarship now names its
+  foundation and the 105-overseas-students-a-year basis, the Guangdong and
+  International Star entries lost their qualifiers, and "Academic Scholarship"
+  became "HITSZ Major Award Academic Scholarship". Award separators are now
+  language-aware (`，`/`。` on the Chinese page).
+- The footer stays. `docs/index.html` had lost it along with its closing tags,
+  which read as an unfinished hand edit rather than a decision.
+
+**English fixes** (typos only, meaning untouched): *delibrately → deliberately*,
+*accross → across*, *inspirted → inspired*, *Most notibly → Most notably*,
+*full stack → full-stack*, *the HIT's → HIT's*, *Docker contained → Docker
+containerised*, missing trailing newline in `nomin.md`.
+
+**Known inconsistency, not resolved by this pass:** the FaceMeta case study now
+says the system was *tested live* for international students in Fall 2026, while
+its tagline, metric and home-page highlight still say the deployment was
+official. Only the prose was rewritten; the numbers were left alone rather than
+guessed.
+
+`python build.py` emits 11 pages; `python scripts/check_site.py` passes.
+
 ## 2026-12-02 — The CV removed entirely
 
 The owner found sensitive information in his CV document after it had been

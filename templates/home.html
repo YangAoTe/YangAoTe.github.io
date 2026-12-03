@@ -68,11 +68,13 @@
       <span class="entry__when">{{ fmt_range(w.start, w.end, false, lang, ui) }}</span>
     </p>
     <p class="entry__org">{{ tr(w.company, lang) }}</p>
+    {%- if w.highlights %}
     <ul>
       {%- for h in w.highlights %}
       <li>{{ tr(h, lang) }}</li>
       {%- endfor %}
     </ul>
+    {%- endif %}
   </div>
   {%- endfor %}
 </section>
@@ -81,8 +83,10 @@
 <section class="wrap">
   <h2>{{ ui.honorsAndAwards }}</h2>
   <ul>
+    {%- set comma = '，' if lang == 'zh' else ', ' %}
+    {%- set fullstop = '。' if lang == 'zh' else '.' %}
     {%- for a in featured_awards %}
-    <li><strong>{{ tr(a.title, lang) }}</strong>, {{ tr(a.context, lang) }}, {{ fmt_date(a.date, lang) }}.</li>
+    <li><strong>{{ tr(a.title, lang) }}</strong>{% if a.context %}{{ comma }}{{ tr(a.context, lang) }}{% endif %}{{ comma }}{{ fmt_date(a.date, lang) }}{{ fullstop }}</li>
     {%- endfor %}
   </ul>
 </section>
@@ -92,18 +96,6 @@
   <ul>
     {%- for i in profile.basics.interests %}
     <li>{{ tr(i, lang) }}</li>
-    {%- endfor %}
-  </ul>
-</section>
-
-<section class="wrap">
-  <h2>{{ ui.skills }}</h2>
-  <ul>
-    {%- for s in profile.skills %}
-    <li><strong>{{ tr(s.name, lang) }}:</strong> {{ s.keywords | join(', ') }}</li>
-    {%- endfor %}
-    {%- for l in profile.languages %}
-    <li><strong>{{ tr(l.language, lang) }}:</strong> {{ tr(l.fluency, lang) }}</li>
     {%- endfor %}
   </ul>
 </section>

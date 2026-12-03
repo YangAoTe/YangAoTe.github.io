@@ -16,7 +16,7 @@ colour accent — the only decoration is a line.
 The home page runs: hero with name, degree, affiliation and one line of links
 (**GitHub · LinkedIn · Email**), a strip of four numbers, then Selected
 Projects, Education, Experience, Leadership, Honors and Awards, Research
-Interests, Skills.
+Interests.
 
 There is **no CV page and no CV PDF** on this site. Both were removed on
 request; any CV document is kept private and shared directly.
