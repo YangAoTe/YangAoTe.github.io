@@ -14,7 +14,7 @@
   </div>
   {%- if profile.basics.photo %}
   <figure class="hero__figure">
-    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
+    <img src="/assets/img/portrait.jpg?v=2" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" fetchpriority="high" />
   </figure>
   {%- endif %}
 </section>
