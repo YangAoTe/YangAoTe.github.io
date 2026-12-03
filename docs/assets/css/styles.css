@@ -75,7 +75,7 @@ h1 .zh {
 
 h2 {
   font-size: calc(1.3rem + 4px);
-  margin: 2rem 0 0.45rem;
+  margin: 2rem 0 calc(0.45rem + 5px);
   padding-bottom: 0.2rem;
   border-bottom: 1px solid var(--rule);
 }
@@ -239,7 +239,7 @@ blockquote {
 
 /* --- Entries ------------------------------------------------------------ */
 .entry {
-  margin: 0 0 1.3rem;
+  margin: 0 0 0.8rem;
 }
 
 .entry:last-child {
@@ -269,7 +269,7 @@ blockquote {
 .entry__org {
   color: var(--muted);
   font-size: 1rem;
-  margin: 0 0 0.35rem;
+  margin: 0 0 0.2rem;
 }
 
 .entry ul {
