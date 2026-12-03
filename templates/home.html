@@ -2,11 +2,6 @@
 
 {% block main %}
 <section class="hero">
-  {%- if profile.basics.photo %}
-  <figure class="hero__figure">
-    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
-  </figure>
-  {%- endif %}
   <div class="hero__text">
     <h1>{{ profile.basics.name }}<span class="zh" lang="zh-Hans">{{ profile.basics.nameZh }}</span></h1>
     <p class="hero__role">{% if lang == 'zh' %}{{ tr(profile.education[0].area, lang) }} · {{ tr(profile.education[0].studyType, lang) }}{% else %}{{ tr(profile.education[0].studyType, lang) }} in {{ tr(profile.education[0].area, lang) }}{% endif %}</p>
@@ -15,7 +10,13 @@
       {%- for p in profile.basics.profiles %}<a href="{{ p.url }}" rel="me">{{ p.network }}</a><span class="sep">·</span>{% endfor %}
       <a href="mailto:{{ profile.basics.email }}">{{ ui.emailShort }}</a>
     </p>
+    <p class="hero__grad">{{ ui.graduation | replace('{year}', profile.education[0].end[:4]) }}</p>
   </div>
+  {%- if profile.basics.photo %}
+  <figure class="hero__figure">
+    <img src="/assets/img/portrait.jpg" width="400" height="500" alt="{{ tr(profile.basics.photoAlt, lang) }}" />
+  </figure>
+  {%- endif %}
 </section>
 
 <section class="wrap">
@@ -84,7 +85,7 @@
 
 <section class="wrap">
   <h2>{{ ui.honorsAndAwards }}</h2>
-  <ul>
+  <ul class="awards">
     {%- set comma = '，' if lang == 'zh' else ', ' %}
     {%- set fullstop = '。' if lang == 'zh' else '.' %}
     {%- for a in featured_awards %}

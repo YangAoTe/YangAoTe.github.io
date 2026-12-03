@@ -51,6 +51,7 @@ ui:
     themeLight: Switch to light theme
     themeDark: Switch to dark theme
     emailShort: Email
+    graduation: "Expected to Graduate in {year}"
     details: Details
     shortBio: Short Bio
     bio: Bio
@@ -119,6 +120,7 @@ ui:
     themeLight: 切换到浅色主题
     themeDark: 切换到深色主题
     emailShort: 电子邮件
+    graduation: 预计 {year} 年毕业
     details: 详情
     shortBio: 简介
     bio: 简介

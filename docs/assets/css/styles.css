@@ -74,14 +74,14 @@ h1 .zh {
 }
 
 h2 {
-  font-size: calc(1.3rem + 2px);
+  font-size: calc(1.3rem + 4px);
   margin: 2rem 0 0.45rem;
   padding-bottom: 0.2rem;
   border-bottom: 1px solid var(--rule);
 }
 
 h3 {
-  font-size: calc(1.05rem + 2px);
+  font-size: calc(1.05rem + 4px);
   margin: 1.4rem 0 0.2rem;
 }
 
@@ -177,7 +177,10 @@ blockquote {
 
 /* --- Hero --------------------------------------------------------------- */
 .hero {
-  display: block;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8.5rem;
+  gap: 1.8rem;
+  align-items: start;
   padding: 1.8rem 0 0.4rem;
 }
 
@@ -214,6 +217,12 @@ blockquote {
 .hero__links .sep {
   color: var(--rule-strong);
   padding: 0 0.5em;
+}
+
+.hero__grad {
+  margin: 0.35rem 0 0;
+  font-size: 1rem;
+  color: var(--muted);
 }
 
 .hero__figure {
@@ -268,6 +277,11 @@ blockquote {
 
 .entry ul li {
   margin-bottom: 0.25rem;
+}
+
+/* --- Awards ------------------------------------------------------------- */
+.awards {
+  font-size: 1rem;
 }
 
 /* --- Projects ----------------------------------------------------------- */
