@@ -314,6 +314,27 @@ figcaption {
   background: #f7f7f5;
 }
 
+/* Video and a still side by side: both are tall portrait media, so match
+   their height and let the widths follow. */
+.demo-row {
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  margin: 1.3rem 0 1.5rem;
+}
+
+.demo-row .demo {
+  margin: 0;
+  max-width: none;
+}
+
+.demo-row video,
+.demo-row .demo img {
+  height: 30rem;
+  width: auto;
+  max-width: 100%;
+}
+
 .demo__frame {
   display: grid;
   place-items: center;
@@ -460,6 +481,16 @@ caption {
 
   .hero__figure img {
     width: 6rem;
+  }
+
+  .demo-row {
+    flex-direction: column;
+  }
+
+  .demo-row video,
+  .demo-row .demo img {
+    height: auto;
+    width: 100%;
   }
 }
 

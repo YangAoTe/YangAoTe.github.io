@@ -101,13 +101,13 @@
       <span>Backend and recognition design · Aug 2026 – present</span>
       <span>Python, InsightFace, ONNX Runtime, Flask, Docker, SQLite, Kotlin, CameraX, ML Kit</span>
     </div>
-  </header>
-
-  <figure class="demo">    <video src="/assets/img/facemeta.mp4" controls preload="metadata" loop muted playsinline
-           aria-label="Screen recording of FaceMeta — Campus-Wide Semester Registration">
-      <a href="/assets/img/facemeta.mp4">FaceMeta — Campus-Wide Semester Registration</a>
-    </video>  </figure>
-
+  </header>  <div class="demo-row">
+    <figure class="demo">      <video src="/assets/img/facemeta.mp4" controls preload="metadata" loop muted playsinline
+             aria-label="Screen recording of FaceMeta — Campus-Wide Semester Registration">
+        <a href="/assets/img/facemeta.mp4">FaceMeta — Campus-Wide Semester Registration</a>
+      </video>    </figure>    <figure class="demo">
+      <img src="/assets/img/facemeta-img.jpg" alt="Notice about the self-service registration kiosks, and one of the terminals set up in the Building H lobby." loading="lazy" />
+    </figure>  </div>
   <div class="prose">
     <h2 id="what-i-did">What I did</h2>
 <p>I built the recognition and registration backend for the new semester campus re-registration system. Detection runs on the Android worker terminal; recognition runs on a Docker containerised server within the school network, so the worker terminal never stores any facial data or runs any recognition computation. A match needs cosine distance ≤ 0.60 and a 0.10 margin over the second-best student, registration is idempotent, and every decision goes to an append-only audit log. It was tested live for international students in Fall 2026 and is set to cover all students on campus from Spring 2027.</p>

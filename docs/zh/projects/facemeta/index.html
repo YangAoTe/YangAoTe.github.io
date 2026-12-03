@@ -101,13 +101,13 @@
       <span>后端与识别方案设计 · 2026.08 – 至今</span>
       <span>Python, InsightFace, ONNX Runtime, Flask, Docker, SQLite, Kotlin, CameraX, ML Kit</span>
     </div>
-  </header>
-
-  <figure class="demo">    <video src="/assets/img/facemeta.mp4" controls preload="metadata" loop muted playsinline
-           aria-label="演示录屏： FaceMeta — 全校学期注册系统">
-      <a href="/assets/img/facemeta.mp4">FaceMeta — 全校学期注册系统</a>
-    </video>  </figure>
-
+  </header>  <div class="demo-row">
+    <figure class="demo">      <video src="/assets/img/facemeta.mp4" controls preload="metadata" loop muted playsinline
+             aria-label="演示录屏： FaceMeta — 全校学期注册系统">
+        <a href="/assets/img/facemeta.mp4">FaceMeta — 全校学期注册系统</a>
+      </video>    </figure>    <figure class="demo">
+      <img src="/assets/img/facemeta-img.jpg" alt="自助注册终端的使用通知，以及部署在 H 栋教学楼大厅的一台注册终端。" loading="lazy" />
+    </figure>  </div>
   <div class="prose">
     <h2 id="_1">我做了什么</h2>
 <p>我负责新学期校园复注册系统的识别与注册后端。检测运行在 Android 工作终端上，识别运行在学校网络内的 Docker 容器化服务器上，因此终端既不保存任何人脸数据，也不承担任何识别计算。匹配要求余弦距离 ≤ 0.60，且比次优候选至少优出 0.10；注册是幂等的，每次判定都写入只可追加的审计日志。系统已于 2026 年秋季学期面向国际学生实地测试，并计划从 2027 年春季学期起覆盖全体在校学生。</p>

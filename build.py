@@ -459,9 +459,17 @@ def main() -> int:
                 ),
                 None,
             )
+            still = next(
+                (
+                    f"/assets/img/{slug}-img{ext}"
+                    for ext in (".jpg", ".jpeg", ".png", ".webp")
+                    if (ASSETS / "img" / f"{slug}-img{ext}").exists()
+                ),
+                None,
+            )
             render("project.html", alt[lang], lang, "project", seo, alt, og,
                    project=p, body=parse_content(slug, lang),
-                   video=video,
+                   video=video, still=still,
                    demo=(f"/assets/img/{slug}.gif" if (ASSETS / "img" / f"{slug}.gif").exists() else None))
 
     # 404 (English, with a Chinese block inside)

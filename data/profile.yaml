@@ -202,6 +202,9 @@ projects:
       hint:
         en: Terminal capture screen at 1080×1920 with the student's face blurred, plus one photo of a terminal in place.
         zh: 1080×1920 的终端采集界面截图（学生面部需模糊），以及一张部署在注册点的终端实拍。
+    stillAlt:
+      en: Notice about the self-service registration kiosks, and one of the terminals set up in the Building H lobby.
+      zh: 自助注册终端的使用通知，以及部署在 H 栋教学楼大厅的一台注册终端。
 
   - slug: nomin
     featured: true
