@@ -17,9 +17,9 @@ build keeps them.
   that version is published. The rank sentence moved out of the bio.
 - Section label: "CS junior at HIT Shenzhen (2/118) …".
 - **Cohort corrected: 137 → 118** at the owner's word. The derived "top 1.5%"
-  claim was restated as "top 2%" wherever it sat beside the rank (education
-  note, home-page highlight, award context, both SEO descriptions): rank 2 of
-  118 is 1.69%, so "top 1.5%" no longer held. No rank claim appears in the bio.
+  claim was restated as "top 2%" where it sat beside the rank (education note,
+  award context, both SEO descriptions): rank 2 of 118 is 1.69%, so "top 1.5%"
+  no longer held. No rank claim appears in the bio.
 - Mongolian name spelling corrected to `Энхтөр Ялалт`.
 - Research interests replaced with three research directions (AI safety,
   computer vision for face recognition, AI cybersecurity).
@@ -30,6 +30,12 @@ build keeps them.
 
 **Home-page structure**
 
+- **The four-number strip is gone.** Rank, automated tests, the Fall 2026
+  deployment and the tutoring attendance figures no longer appear as tiles.
+  Research Interests moved into that slot, directly under the hero and above the
+  bio; the duplicate section at the foot of the page was removed. `build.py` no
+  longer builds the strip and the `.highlights`/`.highlight` rules were deleted
+  from `styles.css`. Rank now survives only in the education line.
 - Experience and Leadership entries no longer carry bullet highlights. The
   `highlights` blocks were removed from `data/profile.yaml` and the template
   now renders the list only if one exists.
@@ -57,9 +63,10 @@ containerised*, missing trailing newline in `nomin.md`.
 
 **Known inconsistency, not resolved by this pass:** the FaceMeta case study now
 says the system was *tested live* for international students in Fall 2026, while
-its tagline, metric and home-page highlight still say the deployment was
-official. Only the prose was rewritten; the numbers were left alone rather than
-guessed.
+its tagline and metric still describe the deployment as official. Only the prose
+was rewritten; the numbers were left alone rather than guessed. The NOMIN page
+has the mirror-image problem: its case study now claims the full stack and the
+UI/UX, but `role` in `profile.yaml` still says "Backend and retrieval pipeline".
 
 `python build.py` emits 11 pages; `python scripts/check_site.py` passes.
 

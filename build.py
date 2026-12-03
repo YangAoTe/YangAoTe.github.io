@@ -342,29 +342,6 @@ def main() -> int:
     projects = profile["projects"]
     featured_awards = [a for a in profile["awards"] if a.get("featured")]
 
-    highlights = [
-        {
-            "value": f"{profile['education'][0]['rank']}/{profile['education'][0]['cohort']}",
-            "label": {"en": "Rank in major", "zh": "专业排名"},
-            "note": {"en": "Top 2% · HITSZ", "zh": "前 2% · 哈工大（深圳）"},
-        },
-        {
-            "value": "201 + 30",
-            "label": {"en": "Automated tests", "zh": "自动化测试"},
-            "note": {"en": "Server and terminal", "zh": "服务端与终端"},
-        },
-        {
-            "value": "Fall 2026",
-            "label": {"en": "Registration live", "zh": "注册系统上线"},
-            "note": {"en": "All students from Spring 2027", "zh": "2027 年春季学期起覆盖全体学生"},
-        },
-        {
-            "value": "1,000+",
-            "label": {"en": "Attendances taught", "zh": "辅导累计人次"},
-            "note": {"en": "20+ sessions led", "zh": "组织 20 余场复习课"},
-        },
-    ]
-
     work_groups = [
         {
             "title": {"en": "Experience", "zh": "工作经历"},
@@ -401,7 +378,6 @@ def main() -> int:
             today=today,
             projects=projects,
             featured_awards=featured_awards,
-            highlights=highlights,
             work_groups=work_groups,
             **ctx,
         )

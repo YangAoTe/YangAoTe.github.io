@@ -20,15 +20,14 @@
 
 <hr />
 
-<div class="highlights">
-  {%- for h in highlights %}
-  <div class="highlight">
-    <span class="highlight__value">{{ h.value }}</span>
-    <span class="highlight__label">{{ tr(h.label, lang) }}</span>
-    <span class="highlight__note">{{ tr(h.note, lang) }}</span>
-  </div>
-  {%- endfor %}
-</div>
+<section class="wrap">
+  <h2>{{ ui.researchInterests }}</h2>
+  <ul>
+    {%- for i in profile.basics.interests %}
+    <li>{{ tr(i, lang) }}</li>
+    {%- endfor %}
+  </ul>
+</section>
 
 <p class="lede wrap">{{ tr(profile.basics.summary, lang) }}</p>
 
@@ -87,15 +86,6 @@
     {%- set fullstop = '。' if lang == 'zh' else '.' %}
     {%- for a in featured_awards %}
     <li><strong>{{ tr(a.title, lang) }}</strong>{% if a.context %}{{ comma }}{{ tr(a.context, lang) }}{% endif %}{{ comma }}{{ fmt_date(a.date, lang) }}{{ fullstop }}</li>
-    {%- endfor %}
-  </ul>
-</section>
-
-<section class="wrap">
-  <h2>{{ ui.researchInterests }}</h2>
-  <ul>
-    {%- for i in profile.basics.interests %}
-    <li>{{ tr(i, lang) }}</li>
     {%- endfor %}
   </ul>
 </section>

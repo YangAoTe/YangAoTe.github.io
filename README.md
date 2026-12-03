@@ -14,9 +14,8 @@ column, hairline rules between sections. No cards, no icons, no ornament, no
 colour accent — the only decoration is a line.
 
 The home page runs: hero with name, degree, affiliation and one line of links
-(**GitHub · LinkedIn · Email**), a strip of four numbers, then Selected
-Projects, Education, Experience, Leadership, Honors and Awards, Research
-Interests.
+(**GitHub · LinkedIn · Email**), research interests, a short bio, then Selected
+Projects, Education, Experience, Leadership, Honors and Awards.
 
 There is **no CV page and no CV PDF** on this site. Both were removed on
 request; any CV document is kept private and shared directly.

@@ -54,8 +54,9 @@ Both must pass before a commit. `build.py` needs Python 3.11+ with `jinja2`,
   keep `hreflang` (`en`, `zh-Hans`, `x-default`) and a canonical URL.
 - Chinese strings in `data/profile.yaml` must sit on a single line; a folded
   block (`>-`) inserts a space between the lines and breaks Chinese prose.
-- Home-page section order: Selected Projects, Education, Experience,
-  Leadership, Honors and Awards, Research Interests.
+- Home-page section order: Research Interests, the bio, Selected Projects,
+  Education, Experience, Leadership, Honors and Awards. No statistics strip,
+  no Skills section.
 - Commit messages: `feat:`, `fix:`, `content:`, `docs:`, `style:`, `a11y:`.
 
 ## Deployment
