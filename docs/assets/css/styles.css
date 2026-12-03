@@ -231,6 +231,14 @@ blockquote {
   justify-self: end;
 }
 
+/* Pull the portrait 200 px in from the right edge on wide screens; the grid
+   keeps the text column untouched, so nothing re-wraps. */
+@media (min-width: 60rem) {
+  .hero__figure {
+    margin-right: 200px;
+  }
+}
+
 .hero__figure img {
   display: block;
   width: 8.5rem;
@@ -262,7 +270,7 @@ blockquote {
 
 .entry__when {
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 1rem;
   white-space: nowrap;
 }
 
