@@ -251,7 +251,7 @@ projects:
       en: An agent orchestration layer kept strictly separate from a banking core, with tiered risk policy and single-use authorisation.
       zh: 与银行核心完全分离的智能体编排层，具备分级风险策略与一次性授权。
     period:
-      en: October 2026
+      en: Oct 2026
       zh: "2026.10"
     role:
       en: Backend and architecture
