@@ -181,6 +181,7 @@ blockquote {
   grid-template-columns: minmax(0, 1fr) 8.5rem;
   gap: 1.8rem;
   align-items: start;
+  max-width: var(--measure);
   padding: 1.8rem 0 0.4rem;
 }
 
