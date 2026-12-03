@@ -11,6 +11,7 @@ HTML, one CSS file, one small JS file, a self-hosted font and images.
 from __future__ import annotations
 
 import base64
+import hashlib
 import json
 import re
 import shutil
@@ -347,6 +348,10 @@ def main() -> int:
     )
     env.globals.update(tr=tr, fmt_range=fmt_range, fmt_month=fmt_month, fmt_date=fmt_date_loose)
 
+    # Fingerprint the stylesheet into its URL so a cached copy can never show
+    # stale layout after a rebuild.
+    css_path = ASSETS / "css" / "styles.css"
+    css_ver = hashlib.sha1(css_path.read_bytes()).hexdigest()[:8] if css_path.exists() else "0"
     projects = profile["projects"]
     featured_awards = [a for a in profile["awards"] if a.get("featured")]
 
@@ -389,6 +394,7 @@ def main() -> int:
             seo=seo,
             canonical=canonical,
             alt=alt_urls,
+            css_ver=css_ver,
             og_image=og_image,
             page=page,
             jsonld=jsonld,
